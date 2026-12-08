@@ -1,7 +1,7 @@
 const axios = require('axios');
 const fs = require('fs');
 
-const IPTV_URL = "http://playtvch.lat:8080/get.php?username=56952540870faceztv&password=Casa4663&type=m3u_plus";
+const IPTV_URL = "http://redworld.pro:8880/get.php?username=JuanVenegas&password=7SJ3aNs6qByf&type=m3u_plus";
 const regexFormatoSerie = /\b(S\d+E\d+|temporada|temp|t\d+|capitulo|cap)\b/i;
 
 async function ejecutarSincronizacion() {
