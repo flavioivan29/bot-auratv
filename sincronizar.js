@@ -2,12 +2,12 @@ const axios = require('axios');
 const fs = require('fs');
 
 const IPTV_URL = process.env.IPTV_URL || "http://redworld.pro:8880/get.php?username=JuanVenegas&password=7SJ3aNs6qByf&type=m3u_plus";
-const ARCHIVO_JSON = 'cartelera.json';
+const ARCHIVO_CANALES_JSON = 'canales_jsonbin.json';
+const ARCHIVO_PELICULAS_JSON = 'peliculas_2025_2026.json';
 const ARCHIVO_M3U = 'canales_argentinos.m3u';
 
 const regexFormatoSerie = /\b(S\d+E\d+|temporada|temp|t\d+|capitulo|cap)\b/i;
 
-// Grilla oficial Argentina (sin Adultos, sin Audio y sin señales extranjeras sueltas)
 const GRILLA_ARGENTINA = [
     // Interés general
     { dial: 2, nombre: "Canal 2 Info Flow", category: "Interés general", tvgId: "Canal2InfoFlow.ar", aliases: ["canal 2 info flow", "info flow"] },
@@ -178,7 +178,6 @@ const GRILLA_ARGENTINA = [
     { dial: 605, nombre: "Flow Music", category: "Música", tvgId: "FlowMusic.ar", aliases: ["flow music"] }
 ];
 
-// Palabras prohibidas para descartar adultos, audio y canales extranjeros
 const EXCLUIR_REGEX = /\b(adult|adulto|xxx|playboy|venus|sextreme|hot pack|app audio|radio|rai|tv chile|tv5|antena 3|telesur|bbc|fox news|al jazeera|deutsche welle|tv espana|tv españa|tv galicia|estrellas|arirang|ucl|france 24|new brasil|d news)\b/i;
 
 function extraerAtributo(extinf, attr) {
@@ -204,12 +203,10 @@ function buscarEnGrillaArgentina(nombreCrudo, grupoCrudo) {
     const nombreLimpio = normalizarTexto(nombreCrudo);
     const grupoMin = grupoCrudo.toLowerCase();
 
-    // Evitar confundir señales de otros países (ej. ESPN Colombia, TNT México, Fox Sports MX)
     if (/\b(mx|mexico|méxico|col|colombia|chi|chile|per|peru|perú|br|brasil|usa|esp|españa|ecu|ven)\b/i.test(textoCompleto)) {
         return null;
     }
 
-    // Buscar coincidencia exacta o por alias en nuestra grilla argentina
     for (const item of GRILLA_ARGENTINA) {
         for (const alias of item.aliases) {
             const aliasNorm = normalizarTexto(alias);
@@ -219,7 +216,6 @@ function buscarEnGrillaArgentina(nombreCrudo, grupoCrudo) {
         }
     }
 
-    // Si el grupo explicitly dice Argentina/ARG y no fue excluido, lo conservamos también
     if (/\b(argentina|arg)\b|^ar\s*[:|\-]/i.test(grupoMin)) {
         return {
             dial: 999,
@@ -268,7 +264,7 @@ async function ejecutarSincronizacion() {
             const nombreCrudo = partes.slice(1).join(',').trim() || 'Sin Nombre';
             const nombreMin = nombreCrudo.toLowerCase();
 
-            // 1. PELÍCULAS 2025 / 2026
+            // 1. PELÍCULAS 2025 / 2026 (archivo separado)
             if (urlVideo.includes('/movie/')) {
                 if (
                     grupoMin.includes('en vivo') || grupoMin.includes('live') ||
@@ -301,17 +297,15 @@ async function ejecutarSincronizacion() {
                 continue;
             }
 
-            // 2. IGNORAR SERIES
             if (urlVideo.includes('/series/')) continue;
 
-            // 3. CANALES ARGENTINOS SEGÚN TU GRILLA
+            // 2. CANALES ARGENTINOS (archivo aparte para JSONBin)
             const matchGrilla = buscarEnGrillaArgentina(nombreCrudo, grupo);
             if (!matchGrilla) continue;
 
             const esHD = /\b(hd|fhd|1080)\b/i.test(nombreCrudo);
             const clave = `${matchGrilla.dial}_${matchGrilla.nombre}`;
 
-            // Si ya existe el canal, priorizar la versión HD si la nueva lo es
             if (!canalesMap.has(clave) || (esHD && !canalesMap.get(clave)._esHD)) {
                 canalesMap.set(clave, {
                     _dial: matchGrilla.dial,
@@ -325,22 +319,30 @@ async function ejecutarSincronizacion() {
             }
         }
 
-        // Ordenar por número de dial de la grilla y limpiar campos internos
         const channels = Array.from(canalesMap.values())
             .sort((a, b) => a._dial - b._dial)
             .map(({ _dial, _esHD, ...canalLimpio }) => canalLimpio);
 
-        const payload = {
-            channels,
-            movies
-        };
+        // JSON exclusivo para JSONBin (solo canales argentinos)
+        fs.writeFileSync(
+            ARCHIVO_CANALES_JSON,
+            JSON.stringify({ channels }, null, 2),
+            'utf-8'
+        );
 
-        fs.writeFileSync(ARCHIVO_JSON, JSON.stringify(payload, null, 2), 'utf-8');
+        // JSON aparte con películas 2025/2026
+        fs.writeFileSync(
+            ARCHIVO_PELICULAS_JSON,
+            JSON.stringify({ movies }, null, 2),
+            'utf-8'
+        );
+
+        // M3U aparte solo de canales argentinos
         fs.writeFileSync(ARCHIVO_M3U, construirM3U(channels), 'utf-8');
 
-        console.log(`✅ Canales argentinos capturados: ${channels.length}`);
-        console.log(`🎬 Películas 2025/2026 capturadas: ${movies.length}`);
-        console.log(`📁 Archivos guardados: ${ARCHIVO_JSON} y ${ARCHIVO_M3U}`);
+        console.log(`✅ Canales para JSONBin (${channels.length}): ${ARCHIVO_CANALES_JSON}`);
+        console.log(`✅ Lista M3U canales (${channels.length}): ${ARCHIVO_M3U}`);
+        console.log(`🎬 Películas 2025/2026 (${movies.length}): ${ARCHIVO_PELICULAS_JSON}`);
         process.exit(0);
     } catch (error) {
         console.error("❌ Error durante la sincronización:", error.message);
