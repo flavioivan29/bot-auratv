@@ -1,5 +1,909 @@
 {
-  "channels": [],
+  "channels": [
+    {
+      "name": "America 2",
+      "category": "Interés general",
+      "logo": "http://goldfull.pro:8880/images/933eb3d2ba12c4f69723040906d09478.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/374750",
+      "tvg-id": "AmericaTV.ar"
+    },
+    {
+      "name": "Telefe AMBA HD",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490451",
+      "tvg-id": "Telefe.ar"
+    },
+    {
+      "name": "Tv Publica HD",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/e18523361e24e6508919b799b7e0a144.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490455",
+      "tvg-id": "TVPublica.ar"
+    },
+    {
+      "name": "Eltrece AMBA",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/360499",
+      "tvg-id": "ElTrece.ar"
+    },
+    {
+      "name": "Elnueve HD",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490460",
+      "tvg-id": "ElNueve.ar"
+    },
+    {
+      "name": "TN HD",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490457",
+      "tvg-id": "TN.ar"
+    },
+    {
+      "name": "A 24",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/b58b7fa78b3287771d8164b37a9ee036.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490446",
+      "tvg-id": "A24.ar"
+    },
+    {
+      "name": "C5N",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/df2eed166b86863330578feebd4315a0.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490448",
+      "tvg-id": "C5N.ar"
+    },
+    {
+      "name": "Cronica TV",
+      "category": "Interés general",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWWMmcZCQ5tr1Wv90_JiMagFY_0XjSp1Un3g596k6BiQ&s",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490452",
+      "tvg-id": "CronicaTV.ar"
+    },
+    {
+      "name": "26 TV HD",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/810cc28538dad9335756506f03410daa.jpg",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490438",
+      "tvg-id": "Canal26.ar"
+    },
+    {
+      "name": "La Nacion TV",
+      "category": "Interés general",
+      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_kqtZB_6WG36RuIrX7Npa_XgoeV-KK74HcQ7m9xWQcKI7E=s900-c-k-c0x00ffffff-no-rj",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490466",
+      "tvg-id": "LNPlus.ar"
+    },
+    {
+      "name": "Ciudad Magazine",
+      "category": "Interés general",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a8/Ciudadmagazine-logonuevo.png/revision/latest?cb=20210525001116&path-prefix=es",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490453",
+      "tvg-id": "CiudadMagazine.ar"
+    },
+    {
+      "name": "NET TV",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490459",
+      "tvg-id": "NetTV.ar"
+    },
+    {
+      "name": "TyC Sports",
+      "category": "Deporte",
+      "logo": "http://redworld.pro:8880/images/c5509c4b9b2f0749da4aed3a5ae3d7c3.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/327918",
+      "tvg-id": "TyCSports.ar"
+    },
+    {
+      "name": "NBA - Tv",
+      "category": "Deporte",
+      "logo": "https://luxplayer.norago.tv/img/resize/{{size}}/437404e4-3cbf-4805-bb2a-80b1fad18206.jpg",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/521945",
+      "tvg-id": "NBATV.ar"
+    },
+    {
+      "name": "Discovery Turbo HD",
+      "category": "Deporte",
+      "logo": "http://redworld.pro:8880/images/1463afaef86d27073fa41c8053a853a4.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/318611",
+      "tvg-id": "DiscoveryTurbo.ar"
+    },
+    {
+      "name": "Disney Channel HD",
+      "category": "Infantiles",
+      "logo": "http://127.0.0.1/",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/567857",
+      "tvg-id": "DisneyChannel.ar"
+    },
+    {
+      "name": "Nickelodeon HD",
+      "category": "Infantiles",
+      "logo": "http://127.0.0.1/",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/567886",
+      "tvg-id": "Nickelodeon.ar"
+    },
+    {
+      "name": "Cartoon Network",
+      "category": "Infantiles",
+      "logo": "http://redworld.pro:8880/images/c67ab172eb643fea7070b0a3514f4459.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/321974",
+      "tvg-id": "CartoonNetwork.ar"
+    },
+    {
+      "name": "Discovery Kids",
+      "category": "Infantiles",
+      "logo": "http://redworld.pro:8880/images/9616dc155d8f864cd00ba06266376b5e.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/321976",
+      "tvg-id": "DiscoveryKids.ar"
+    },
+    {
+      "name": "Cartoonito",
+      "category": "Infantiles",
+      "logo": "http://redworld.pro:8880/images/be37514186ea0e9928444db722509319.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/321975",
+      "tvg-id": "Cartoonito.ar"
+    },
+    {
+      "name": "Disney Jr",
+      "category": "Infantiles",
+      "logo": "http://redworld.pro:8880/images/69ee308370f166ebd34ee64895d1c9a8.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/321981",
+      "tvg-id": "DisneyJr.ar"
+    },
+    {
+      "name": "Baby TV",
+      "category": "Infantiles",
+      "logo": "http://redworld.pro:8880/images/637e562dbf5fd427957eb42dcd838054.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/321969",
+      "tvg-id": "BabyTV.ar"
+    },
+    {
+      "name": "Nick Jrs",
+      "category": "Infantiles",
+      "logo": "http://127.0.0.1/",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/567885",
+      "tvg-id": "NickJr.ar"
+    },
+    {
+      "name": "HBO Este",
+      "category": "Cine & Series",
+      "logo": "https://luxplayer.norago.tv/img/resize/{{size}}/3f5bffbd-5839-4d1f-9fbd-ed54cc781e84.jpg",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/521919",
+      "tvg-id": "HBO.ar"
+    },
+    {
+      "name": "Universal Cinema",
+      "category": "Cine & Series",
+      "logo": "http://daleplay.club:8080/images/2f9119fd3e55f3968f4c683b2e9916d9.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/414523",
+      "tvg-id": "UniversalCinema.ar"
+    },
+    {
+      "name": "Universal Comedy",
+      "category": "Cine & Series",
+      "logo": "http://daleplay.club:8080/images/10960c1507792b39f21c3a1066a426a9.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/414519",
+      "tvg-id": "UniversalComedy.ar"
+    },
+    {
+      "name": "Universal Reality",
+      "category": "Cine & Series",
+      "logo": "http://daleplay.club:8080/images/b5cd18267789d07c58596bcae4f0055f.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/414522",
+      "tvg-id": "UniversalReality.ar"
+    },
+    {
+      "name": "Cine AR",
+      "category": "Cine & Series",
+      "logo": "http://redworld.pro:8880/images/9886b06ab7ad16606fa6213688d32688.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490461",
+      "tvg-id": "CineAR.ar"
+    },
+    {
+      "name": "Cinemax",
+      "category": "Cine & Series",
+      "logo": "http://127.0.0.1/",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/567825",
+      "tvg-id": "Cinemax.ar"
+    },
+    {
+      "name": "Volver",
+      "category": "Cine & Series",
+      "logo": "http://redworld.pro:8880/images/beae63ae6ceadf54861fc3a9fe4ea8a1.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490449",
+      "tvg-id": "Volver.ar"
+    },
+    {
+      "name": "Space HD",
+      "category": "Cine & Series",
+      "logo": "http://127.0.0.1/",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/567894",
+      "tvg-id": "Space.ar"
+    },
+    {
+      "name": "Cinecanal HD",
+      "category": "Cine & Series",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfY_V6-B2g_kEqycv8FnYBzZZca7242M3uLw&usqp=CAU",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/414479",
+      "tvg-id": "Cinecanal.ar"
+    },
+    {
+      "name": "TNT HD",
+      "category": "Cine & Series",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREx6xag_8jHvToBLGBqlHfK3Y6oMAi5cqnLw&usqp=CAU",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/414473",
+      "tvg-id": "TNT.ar"
+    },
+    {
+      "name": "TNT Series HD",
+      "category": "Cine & Series",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS412_DLemKjbNR286Bqh-5--md7yWlo7F9sw&usqp=CAU",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/414476",
+      "tvg-id": "TNTSeries.ar"
+    },
+    {
+      "name": "FX HD",
+      "category": "Cine & Series",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJq1YUknstlcWYR_a39Pbh-VKNQP_noF_rDg&usqp=CAU",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/414497",
+      "tvg-id": "FX.ar"
+    },
+    {
+      "name": "STAR Channel HD",
+      "category": "Cine & Series",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpUSC9j9pUIeP68TVeZFtU_BOi3beYtu0zAw&usqp=CAU",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/414459",
+      "tvg-id": "StarChannel.ar"
+    },
+    {
+      "name": "Sony HD",
+      "category": "Cine & Series",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmUM5s02mVJaBsX8VO8xATB9ivrYta859D9g&usqp=CAU",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/414488",
+      "tvg-id": "SonyChannel.ar"
+    },
+    {
+      "name": "Warner Channel HD",
+      "category": "Cine & Series",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHNIfv7VLUeS2w8eoF4b-k5psDxmpHYqkxew&usqp=CAU",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/414485",
+      "tvg-id": "WarnerChannel.ar"
+    },
+    {
+      "name": "AXN HD",
+      "category": "Cine & Series",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFDesPfe1ZHPS8Manr4Gh-S3dP6FhllqYVjg&usqp=CAU",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/414483",
+      "tvg-id": "AXN.ar"
+    },
+    {
+      "name": "Studio Universal",
+      "category": "Cine & Series",
+      "logo": "http://127.0.0.1/",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/567896",
+      "tvg-id": "StudioUniversal.ar"
+    },
+    {
+      "name": "A&E Mundo HD",
+      "category": "Cine & Series",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQjV-u5jw-GdHMR9tjbDC9wxDWINx3jLXRUQ&usqp=CAU",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/414453",
+      "tvg-id": "AAndE.ar"
+    },
+    {
+      "name": "TCM HD",
+      "category": "Cine & Series",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5C2mxnbZhloXPJ9g7G5nwhyJmJNq06VlqpQ&usqp=CAU",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/414491",
+      "tvg-id": "TCM.ar"
+    },
+    {
+      "name": "AMC HD",
+      "category": "Cine & Series",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRPXbkxZVQKnNqZ0tcPBhMhdHUgLcP3Kw0fw&usqp=CAU",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/414503",
+      "tvg-id": "AMC.ar"
+    },
+    {
+      "name": "Golden HD",
+      "category": "Cine & Series",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxytfwU0t7hq8tWkwnq1tr0_J-NnCk_nV1Ow&usqp=CAU",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/414506",
+      "tvg-id": "Golden.ar"
+    },
+    {
+      "name": "Comedy Central",
+      "category": "Cine & Series",
+      "logo": "http://redworld.pro:8880/images/a51225758abea32eaf3d0979692f58f9.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/526434",
+      "tvg-id": "ComedyCentral.ar"
+    },
+    {
+      "name": "Paramount",
+      "category": "Cine & Series",
+      "logo": "https://luxplayer.norago.tv/img/resize/{{size}}/f91c354d-b752-4aa4-b6b1-b6d8e2fe03fd.jpg",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/521929",
+      "tvg-id": "Paramount.ar"
+    },
+    {
+      "name": "Pasiones HD",
+      "category": "Cine & Series",
+      "logo": "http://127.0.0.1/",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/567888",
+      "tvg-id": "Pasiones.ar"
+    },
+    {
+      "name": "Telemundo",
+      "category": "Cine & Series",
+      "logo": "http://127.0.0.1/",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/354747",
+      "tvg-id": "Telemundo.ar"
+    },
+    {
+      "name": "TNT Novelas HD",
+      "category": "Cine & Series",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/422647",
+      "tvg-id": "TNTNovelas.ar"
+    },
+    {
+      "name": "Tlnovelas HD",
+      "category": "Cine & Series",
+      "logo": "http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/564223",
+      "tvg-id": "Tlnovelas.ar"
+    },
+    {
+      "name": "Lifetime HD",
+      "category": "Cine & Series",
+      "logo": "http://redworld.pro:8880/images/4e6a938c29df214ad11bef9ee275cd76.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/318632",
+      "tvg-id": "Lifetime.ar"
+    },
+    {
+      "name": "El Gourmet",
+      "category": "Estilo de vida",
+      "logo": "http://redworld.pro:8880/images/0e8398e1532318e98927555bc11e0ae1.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/318616",
+      "tvg-id": "ElGourmet.ar"
+    },
+    {
+      "name": "Food Networks",
+      "category": "Estilo de vida",
+      "logo": "http://redworld.pro:8880/images/171bed54be08f6a5b7f22c2b0118067d.jpg",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/521985",
+      "tvg-id": "FoodNetwork.ar"
+    },
+    {
+      "name": "E! Entertainment Television HD",
+      "category": "Estilo de vida",
+      "logo": "http://redworld.pro:8880/images/d2013b7cc5f536c09e36980ede2b5ebc.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/318626",
+      "tvg-id": "E.ar"
+    },
+    {
+      "name": "Discovery Home & Health HD",
+      "category": "Estilo de vida",
+      "logo": "http://redworld.pro:8880/images/980dba9f836545ed57db65c90a92b7a7.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/318605",
+      "tvg-id": "HomeAndHealth.ar"
+    },
+    {
+      "name": "TLC HD",
+      "category": "Estilo de vida",
+      "logo": "http://redworld.pro:8880/images/aa27e0d625d7cc2eee7e173496c16fca.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/318629",
+      "tvg-id": "TLC.ar"
+    },
+    {
+      "name": "HGTV HD",
+      "category": "Estilo de vida",
+      "logo": "http://redworld.pro:8880/images/8361b0aa15c201aba7d73d0b6193b6c7.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/318631",
+      "tvg-id": "HGTV.ar"
+    },
+    {
+      "name": "Canal 21",
+      "category": "Variedades",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/361273",
+      "tvg-id": "Canal21.ar"
+    },
+    {
+      "name": "EWTN",
+      "category": "Variedades",
+      "logo": "https://www.ewtn.com/assets/ewtn-badge-58f0dd80b4f161197d2d55f4af30ac2a7d29fcd9677c9f84afd61b53890fffe7.jpg",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/384002",
+      "tvg-id": "EWTN.ar"
+    },
+    {
+      "name": "National Geographic HD",
+      "category": "Documentales",
+      "logo": "http://redworld.pro:8880/images/7a9d62e859726cf7afa212b05ad79f7f.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/318620",
+      "tvg-id": "NatGeo.ar"
+    },
+    {
+      "name": "Discovery Channel HD",
+      "category": "Documentales",
+      "logo": "http://redworld.pro:8880/images/12a8ebd221c1cc385dc020a7d31e8cce.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/318603",
+      "tvg-id": "DiscoveryChannel.ar"
+    },
+    {
+      "name": "Animal Planet HD",
+      "category": "Documentales",
+      "logo": "http://redworld.pro:8880/images/eeafe792a8138ea5239764881a44e50e.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/318624",
+      "tvg-id": "AnimalPlanet.ar"
+    },
+    {
+      "name": "Discovery Theater HD",
+      "category": "Documentales",
+      "logo": "http://redworld.pro:8880/images/a109eebfce6f68ed725f7fa89a059728.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/318609",
+      "tvg-id": "DiscoveryTheater.ar"
+    },
+    {
+      "name": "History Channel HD",
+      "category": "Documentales",
+      "logo": "http://redworld.pro:8880/images/808e99e2aae48ae0129de1185b97dccb.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/318617",
+      "tvg-id": "History.ar"
+    },
+    {
+      "name": "History 2",
+      "category": "Documentales",
+      "logo": "http://redworld.pro:8880/images/83c3720c3926059dcfbd105057cf290d.jpg",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/521993",
+      "tvg-id": "History2.ar"
+    },
+    {
+      "name": "Discovery World HD",
+      "category": "Estilo de vida",
+      "logo": "http://redworld.pro:8880/images/8cd8bfde4f3359975e55ffef11065a50.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/318613",
+      "tvg-id": "DiscoveryWorld.ar"
+    },
+    {
+      "name": "Discovery Science",
+      "category": "Documentales",
+      "logo": "http://redworld.pro:8880/images/d69e2b874961c77fcc63cc7798a56b85.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/318608",
+      "tvg-id": "DiscoveryScience.ar"
+    },
+    {
+      "name": "HTV",
+      "category": "Música",
+      "logo": "http://127.0.0.1/",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/567872",
+      "tvg-id": "HTV.ar"
+    },
+    {
+      "name": "ROCK & POP ( ARGENTINA )",
+      "category": "Interés general",
+      "logo": "http://goldfull.pro:8880/images/59c7026544beaaa79d5e6830708de73f.jpg",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/166764",
+      "tvg-id": "rockpop.ar"
+    },
+    {
+      "name": "| $ŠPN-1",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/669465c0bb8b14bd996ebeb2e1b3d0da.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/327914",
+      "tvg-id": "spn1.ar"
+    },
+    {
+      "name": "| [$ŠPN 2]",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/06f8b949029a4cf1f5b2021eed2e8159.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/327915",
+      "tvg-id": "spn2.ar"
+    },
+    {
+      "name": "| ($ŠPN -3)",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/65b140dd9ebf0ec2b2a8c1565fa90080.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/327916",
+      "tvg-id": "spn3.ar"
+    },
+    {
+      "name": "| [$ŠPN) PREMIUM",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/669465c0bb8b14bd996ebeb2e1b3d0da.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/327917",
+      "tvg-id": "spnpremium.ar"
+    },
+    {
+      "name": "| FUT SPORTS",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/2fcdc22ef23e33323bae9ea84c53d7c7.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/327919",
+      "tvg-id": "futsports.ar"
+    },
+    {
+      "name": "| F0X $PORTS 1",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/6dc7503c4fbdb327b24ffc5318ae0f7a.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/328108",
+      "tvg-id": "f0xports1.ar"
+    },
+    {
+      "name": "| F0X $PORTS 2",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/4e30238679427cf61979378dc815f0ae.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/328109",
+      "tvg-id": "f0xports2.ar"
+    },
+    {
+      "name": "| F0X $PORTS 3",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/777b383eea161b73957a45bcc559efb9.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/328110",
+      "tvg-id": "f0xports3.ar"
+    },
+    {
+      "name": "| F0X $PORTS PREMIUM",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/65d1b536a5c2eb33ca65344adeabdfba.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/328111",
+      "tvg-id": "f0xportspremium.ar"
+    },
+    {
+      "name": "Canal Gen Tv  - C.A B.A",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359917",
+      "tvg-id": "canalgentvcaba.ar"
+    },
+    {
+      "name": "Canal Atv - C.A.B.A",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359918",
+      "tvg-id": "canalatvcaba.ar"
+    },
+    {
+      "name": "Canal Net Tv - C.A.B.A",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359919",
+      "tvg-id": "canalnettvcaba.ar"
+    },
+    {
+      "name": "Canal Urbana Teve - C.A.B.A",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359920",
+      "tvg-id": "canalurbanatevecaba.ar"
+    },
+    {
+      "name": "Canal Neo Tv  - Buenos Aires",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359922",
+      "tvg-id": "canalneotvbuenosaires.ar"
+    },
+    {
+      "name": "Canal Quantica Tv - Buenos Aires",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359923",
+      "tvg-id": "canalquanticatvbuenosaires.ar"
+    },
+    {
+      "name": "Canal Solidaria Tv - Buenos Aires",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359924",
+      "tvg-id": "canalsolidariatvbuenosaires.ar"
+    },
+    {
+      "name": "Canal Cinco Tv - Buenos Aires",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359925",
+      "tvg-id": "canalcincotvbuenosaires.ar"
+    },
+    {
+      "name": "Canal UNLP - Buenos Aires",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359927",
+      "tvg-id": "canalunlpbuenosaires.ar"
+    },
+    {
+      "name": "Canal 8 Mar del Plata - Buenos Aires",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359928",
+      "tvg-id": "canal8mardelplatabuenosaires.ar"
+    },
+    {
+      "name": "Canal Telemix - Buenos Aires",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359930",
+      "tvg-id": "canaltelemixbuenosaires.ar"
+    },
+    {
+      "name": "Canal 3 Pinamar- Buenos Aires",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359931",
+      "tvg-id": "canal3pinamarbuenosaires.ar"
+    },
+    {
+      "name": "Canal SpTv - Buenos Aires",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359933",
+      "tvg-id": "canalsptvbuenosaires.ar"
+    },
+    {
+      "name": "Canal Telecreativa - Buenos Aires",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359934",
+      "tvg-id": "canaltelecreativabuenosaires.ar"
+    },
+    {
+      "name": "Canal 11 de la Costa - Buenos Aires",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359935",
+      "tvg-id": "canal11delacostabuenosaires.ar"
+    },
+    {
+      "name": "Canal Chaco Tv - Chaco",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359936",
+      "tvg-id": "canalchacotvchaco.ar"
+    },
+    {
+      "name": "Canal Azm Tv - Chubut",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359938",
+      "tvg-id": "canalazmtvchubut.ar"
+    },
+    {
+      "name": "Canal 10 Cordoba - Cordoba",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359940",
+      "tvg-id": "canal10cordobacordoba.ar"
+    },
+    {
+      "name": "Canal U - Cordoba",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359941",
+      "tvg-id": "canalucordoba.ar"
+    },
+    {
+      "name": "Canal unitv - Cordoba",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359942",
+      "tvg-id": "canalunitvcordoba.ar"
+    },
+    {
+      "name": "Canal Quatro Tv - Cordoba",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359943",
+      "tvg-id": "canalquatrotvcordoba.ar"
+    },
+    {
+      "name": "Canal C20 - Cordoba",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359945",
+      "tvg-id": "canalc20cordoba.ar"
+    },
+    {
+      "name": "Canal Tru Tv - Cordoba",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/359946",
+      "tvg-id": "canaltrutvcordoba.ar"
+    },
+    {
+      "name": "Canal CorrientesTV - Corrientes",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/360492",
+      "tvg-id": "canalcorrientestvcorrientes.ar"
+    },
+    {
+      "name": "Canal ACV HD - Corrientes",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/360493",
+      "tvg-id": "canalacvcorrientes.ar"
+    },
+    {
+      "name": "Canal Lapacho Tv - Formosa",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/360496",
+      "tvg-id": "canallapachotvformosa.ar"
+    },
+    {
+      "name": "Canal 3 - Formosa",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/360497",
+      "tvg-id": "canal3formosa.ar"
+    },
+    {
+      "name": "Canal 7 - Jujui",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/360498",
+      "tvg-id": "canal7jujui.ar"
+    },
+    {
+      "name": "Canal Televisión Publica Panpeana - La Pampa",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/360501",
+      "tvg-id": "canaltelevisionpublicapanpeanalapampa.ar"
+    },
+    {
+      "name": "Canal Señal U - Mendoza",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/361264",
+      "tvg-id": "canalsenalumendoza.ar"
+    },
+    {
+      "name": "Canal Coope Tv - Mendoza",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/361265",
+      "tvg-id": "canalcoopetvmendoza.ar"
+    },
+    {
+      "name": "Canal 8 - Mendoza",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/361266",
+      "tvg-id": "canal8mendoza.ar"
+    },
+    {
+      "name": "Canal Tum - Misiones",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/361269",
+      "tvg-id": "canaltummisiones.ar"
+    },
+    {
+      "name": "Canal 4 - Misiones",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/361270",
+      "tvg-id": "canal4misiones.ar"
+    },
+    {
+      "name": "Canal 6 Digital - Misiones",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/361271",
+      "tvg-id": "canal6digitalmisiones.ar"
+    },
+    {
+      "name": "Canal Misiones 4 - Misiones",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/361272",
+      "tvg-id": "canalmisiones4misiones.ar"
+    },
+    {
+      "name": "Canal RTN - Neuquen",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/361274",
+      "tvg-id": "canalrtnneuquen.ar"
+    },
+    {
+      "name": "Canal 7 - Neuquen",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/361275",
+      "tvg-id": "canal7neuquen.ar"
+    },
+    {
+      "name": "Canal 10 - Neuquen",
+      "category": "Interés general",
+      "logo": "https://via.placeholder.com/300x450?text=Sin+Logo",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/361276",
+      "tvg-id": "canal10neuquen.ar"
+    },
+    {
+      "name": "| FUT SPORTS OP2",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/2fcdc22ef23e33323bae9ea84c53d7c7.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/327920",
+      "tvg-id": "futsportsop2.ar"
+    },
+    {
+      "name": "| $ŠPN PR3MIUM Opc 2",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/669465c0bb8b14bd996ebeb2e1b3d0da.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/377719",
+      "tvg-id": "spnpr3miumopc2.ar"
+    },
+    {
+      "name": "| Deport TV",
+      "category": "Interés general",
+      "logo": "http://goldfull.pro:8880/images/418d5555f6030759ca609d5ccaabaaa9.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/397594",
+      "tvg-id": "deporttv.ar"
+    },
+    {
+      "name": "G | 13 EL TRECE OPC. A",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490440",
+      "tvg-id": "g13eltreceopca.ar"
+    },
+    {
+      "name": "G | America TV HD*",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490450",
+      "tvg-id": "gamericatv.ar"
+    },
+    {
+      "name": "G | VER TV",
+      "category": "Interés general",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKUuk2eK30VLGHUUSRMHqdFVSmqoA9tcaZ4UZINGGp_Q&s",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490465",
+      "tvg-id": "gvertv.ar"
+    },
+    {
+      "name": "LA GITANA",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/33298a988f6bcfa3e20e456ec22bed84.jpg",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490468",
+      "tvg-id": "lagitana.ar"
+    },
+    {
+      "name": "MZA FM",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/4b68e0f60347c984b048bca901d9f152.jpg",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490469",
+      "tvg-id": "mzafm.ar"
+    },
+    {
+      "name": "G | CRONICA TV",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/e6d86f0dd1f02038b3dd1311ed5f7639.jpeg",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490473",
+      "tvg-id": "gcronicatv.ar"
+    },
+    {
+      "name": "G CANAL 7 SALTA",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/de8c3a2221c2a52944a9fecb8b805edd.jpeg",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490476",
+      "tvg-id": "gcanal7salta.ar"
+    },
+    {
+      "name": "| Multivision",
+      "category": "Interés general",
+      "logo": "http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png",
+      "url": "http://redworld.pro:8880/JuanVenegas/7SJ3aNs6qByf/490477",
+      "tvg-id": "multivision.ar"
+    }
+  ],
   "movies": [
     {
       "name": "Baby (2025)",
@@ -387,7 +1291,7 @@
       "type": "movie"
     },
     {
-      "name": "El último Maestro Aire (2026)",
+      "name": "El último Maestro Aire (2026)\" tvg-logo=\"http://redworld.pro:8880/images/2064e09a148fc105e4baa3d31b8a0ef5.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Avatar: Aang, El último Maestro Aire (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/2064e09a148fc105e4baa3d31b8a0ef5.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/554625.mp4",
@@ -429,7 +1333,7 @@
       "type": "movie"
     },
     {
-      "name": "un lémur en fuga (2026)",
+      "name": "un lémur en fuga (2026)\" tvg-logo=\"http://redworld.pro:8880/images/ff8a5fe52a0bf67e32e5914c3fc9983b.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Bem, un lémur en fuga (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/ff8a5fe52a0bf67e32e5914c3fc9983b.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/554631.mp4",
@@ -478,7 +1382,7 @@
       "type": "movie"
     },
     {
-      "name": "no mueras (2026)",
+      "name": "diviértete, no mueras (2026)\" tvg-logo=\"http://redworld.pro:8880/images/6b09c85fae268925633f58298cc501fb.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Buena suerte, diviértete, no mueras (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/6b09c85fae268925633f58298cc501fb.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/554638.mp4",
@@ -506,7 +1410,7 @@
       "type": "movie"
     },
     {
-      "name": "ladrar (2026)",
+      "name": "rezar, ladrar (2026)\" tvg-logo=\"http://redworld.pro:8880/images/214ca030b0168069b8b3f27b7e8f8da4.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Comer, rezar, ladrar (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/214ca030b0168069b8b3f27b7e8f8da4.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/554642.mp4",
@@ -737,7 +1641,7 @@
       "type": "movie"
     },
     {
-      "name": "la esposa y Ella (2026)",
+      "name": "la esposa y Ella (2026)\" tvg-logo=\"http://redworld.pro:8880/images/e10ae104f08f02dbe34f7863c3f4c9e4.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",El marido, la esposa y Ella (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/e10ae104f08f02dbe34f7863c3f4c9e4.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/554675.mp4",
@@ -1353,7 +2257,7 @@
       "type": "movie"
     },
     {
-      "name": "Love Me (2026)",
+      "name": "Love Me (2026)\" tvg-logo=\"http://redworld.pro:8880/images/bee3aafbfa652088c97f38eccb966f44.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Love Me, Love Me (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/bee3aafbfa652088c97f38eccb966f44.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/554770.mp4",
@@ -1731,7 +2635,7 @@
       "type": "movie"
     },
     {
-      "name": "Rattle & Roll: Evil Origins (2026)",
+      "name": "Rattle & Roll: Evil Origins (2026)\" tvg-logo=\"http://redworld.pro:8880/images/874743474745954755138df19a44b596.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Shake, Rattle & Roll: Evil Origins (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/874743474745954755138df19a44b596.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/554830.mp4",
@@ -1752,7 +2656,7 @@
       "type": "movie"
     },
     {
-      "name": "dulce hogar (2026)",
+      "name": "dulce hogar (2026)\" tvg-logo=\"http://redworld.pro:8880/images/b652ccc348e1774c7d45519745115dbf.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Snoopy presenta: Hogar, dulce hogar (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/b652ccc348e1774c7d45519745115dbf.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/554833.mp4",
@@ -1878,7 +2782,7 @@
       "type": "movie"
     },
     {
-      "name": "yo & la Toscana (2026)",
+      "name": "yo & la Toscana (2026)\" tvg-logo=\"http://redworld.pro:8880/images/a35946492fa30ee00f12525b9b79b969.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Tu, yo & la Toscana (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/a35946492fa30ee00f12525b9b79b969.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/554855.mp4",
@@ -2025,7 +2929,7 @@
       "type": "movie"
     },
     {
-      "name": "mamá! (2026)",
+      "name": "mamá! (2026)\" tvg-logo=\"http://redworld.pro:8880/images/fa2931e7e7a5add476e01b9a288882bc.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",¡Ay, mamá! (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/fa2931e7e7a5add476e01b9a288882bc.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/554876.mp4",
@@ -2067,7 +2971,7 @@
       "type": "movie"
     },
     {
-      "name": "el rescate del siglo (2025)",
+      "name": "el rescate del siglo (2025)\" tvg-logo=\"http://redworld.pro:8880/images/b63be928b0bb7ebf4f5c963a826caedf.jpg\" group-title=\"⭐️Peliculas Peruanas\",Chavín de Huántar, el rescate del siglo (2025)",
       "category": "⭐️Peliculas Peruanas",
       "logo": "http://redworld.pro:8880/images/b63be928b0bb7ebf4f5c963a826caedf.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/554994.mp4",
@@ -2137,7 +3041,7 @@
       "type": "movie"
     },
     {
-      "name": "aquello y todo lo demás (2026)",
+      "name": "aquello y todo lo demás (2026)\" tvg-logo=\"http://redworld.pro:8880/images/a70254b082b7b280239a9808835e480d.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Esto, aquello y todo lo demás (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/a70254b082b7b280239a9808835e480d.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/555945.mp4",
@@ -2145,2016 +3049,2016 @@
     },
     {
       "name": "96 Minutos (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/412aee6f6a6332a23315e088b4d2c879.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556568.mkv",
       "type": "movie"
     },
     {
       "name": "1978 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/c71dd1d3ff47970bc07fe35d4762d13a.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556569.mkv",
       "type": "movie"
     },
     {
       "name": "Acto encubierto (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/75a57cd9f2ec77005b54855c95454a42.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556570.mkv",
       "type": "movie"
     },
     {
       "name": "Ad vitam (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/9cf72f5fe28c5a8ab9a9ffae27f4b6c7.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556571.mkv",
       "type": "movie"
     },
     {
       "name": "Algo embarazada (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/eab3e5405a3a096c1880095fbcaee729.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556572.mkv",
       "type": "movie"
     },
     {
       "name": "Almost Cops (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/f6d7c8ee368261fd6053c96dd5ade420.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556574.mkv",
       "type": "movie"
     },
     {
       "name": "Amanecer sangriento (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/464a3b75ed2cf3a8d6eab307f4deb554.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556575.mkv",
       "type": "movie"
     },
     {
       "name": "El amateur: Operación venganza (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/3a44b51c28fd63681d99426bb1ad2be1.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556576.mkv",
       "type": "movie"
     },
     {
       "name": "Amenaza en el aire (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/297ed915f7b6be4b04d6561d4c67b774.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556577.mkv",
       "type": "movie"
     },
     {
       "name": "Mi amor (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/21b04d6d83da52a1abae33b9e3b18052.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556578.mkv",
       "type": "movie"
     },
     {
       "name": "Animales Peligrosos (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/a9a1018985e4c4fbf62ae649e4adc969.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556579.mkv",
       "type": "movie"
     },
     {
       "name": "A pesar de ti (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/ba2f30a550407192facd645d5f014042.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556580.mkv",
       "type": "movie"
     },
     {
       "name": "A prueba (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/7ba8cea5127e48aff9e8741225ebb6b6.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556581.mkv",
       "type": "movie"
     },
     {
       "name": "Ash (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/ea99d6f724efe6e14546287c3a2d5866.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556582.mkv",
       "type": "movie"
     },
     {
       "name": "Ataque 13 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/180c5573fd130fb660bce7ddabf18fea.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556583.mkv",
       "type": "movie"
     },
     {
       "name": "Bailarina (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/e958440ac1f9ffa055b9d654667de4fc.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556584.mkv",
       "type": "movie"
     },
     {
       "name": "Baramulla (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/429db3f9a2db022a74c8be8be05e5bd1.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556585.mkv",
       "type": "movie"
     },
     {
       "name": "Bastión 36 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/dd15549d8eb4d089258a9fa6e1a3548b.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556586.mkv",
       "type": "movie"
     },
     {
       "name": "Batman Azteca: Choque de imperios (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/cd7f89bb82d55e4a48beeac50cb2b430.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556587.mkv",
       "type": "movie"
     },
     {
       "name": "Belén (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/9f8b607bcc4238fefaa69005474a562e.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556589.mkv",
       "type": "movie"
     },
     {
       "name": "Blanca Nieves (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/8c5e57a60543c35e93b284e46b187faa.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556590.mkv",
       "type": "movie"
     },
     {
       "name": "Bob Esponja: En busca de los pantalones cuadrados (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/c324a616e6e9bdc0b67c77d7b13a8211.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556591.mkv",
       "type": "movie"
     },
     {
       "name": "Duro de casar (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/24bf8ce94ddf7c8518d8ccbc0b63dc3d.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556592.mkv",
       "type": "movie"
     },
     {
       "name": "Bridget Jones: Loca por él (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/3a56edde7602e75a606e5aaf25f7a617.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556593.mkv",
       "type": "movie"
     },
     {
       "name": "Caerás (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/ed56299aca361d8a59c9819f6e14102c.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556594.mkv",
       "type": "movie"
     },
     {
       "name": "El asesino del calendario (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/374341cb28bc99dd06e1c09fce88706c.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556595.mkv",
       "type": "movie"
     },
     {
       "name": "Camina o muere (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/c8edcfce66b9765a25a9cc789a4d8daa.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556596.mkv",
       "type": "movie"
     },
     {
       "name": "Caos: Los crímenes de Manson (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/3e95ce3bbf1aa98ba4753a9640b815fa.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556597.mkv",
       "type": "movie"
     },
     {
       "name": "Capitán América: Un nuevo mundo (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/0d09171ddd62ea721ea41de82025f2d9.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556598.mkv",
       "type": "movie"
     },
     {
       "name": "Caramelo (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/0c210f480c55a4886f9e5b0473e8ff60.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556599.mkv",
       "type": "movie"
     },
     {
       "name": "Casi familia (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/fe3c9067135e7e422fd77f42ab80a999.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556600.mkv",
       "type": "movie"
     },
     {
       "name": "Cacería de brujas (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/a98ff7b88511aa9714b408d9cd9fb2cb.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556601.mkv",
       "type": "movie"
     },
     {
       "name": "Cazadores Del Fin Del Mundo (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/e6d8bbfb0891fe3cbc1b0ea3d272dbf0.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556602.mkv",
       "type": "movie"
     },
     {
       "name": "Chico Bento e a Goiabeira Maraviosa (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/f8e73d2aa098d604be4e075492311bf3.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556603.mkv",
       "type": "movie"
     },
     {
       "name": "Chicos de hielo en el trópico (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/3f5980293f876d459b55c5cc811d49bd.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556604.mkv",
       "type": "movie"
     },
     {
       "name": "Código negro (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/823c89c741bef6888b357b4928e35288.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556605.mkv",
       "type": "movie"
     },
     {
       "name": "Contigo en el futuro (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/0b31b8506c2567d1b688fd6fc2198798.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556606.mkv",
       "type": "movie"
     },
     {
       "name": "Contraataque (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/95b066a614cd5780046a02f1a38136bf.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556607.mkv",
       "type": "movie"
     },
     {
       "name": "Corazón delator (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/b2ad650dd1c866f63ada818a309d1f3f.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556608.mkv",
       "type": "movie"
     },
     {
       "name": "Corina (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/809a40884345706a0fb96b7d9a1262a3.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556609.mkv",
       "type": "movie"
     },
     {
       "name": "Criatura voraz (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/e1d43e2ef86c5f4b5b440dfc49e722e8.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556610.mkv",
       "type": "movie"
     },
     {
       "name": "Criminales De Lujo [Carjackers] (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/fdc98c046c2f88d80af39b1a30aa8059.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556611.mkv",
       "type": "movie"
     },
     {
       "name": "Cuestion de Confianza (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/39eff4297bac51ef5d325c9529cc7746.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556612.mkv",
       "type": "movie"
     },
     {
       "name": "Culpa Mía: Londres (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/407fb52b1a81e4615d229059e6498e59.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556613.mkv",
       "type": "movie"
     },
     {
       "name": "Culpa nuestra (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/7bd3b0ca642a59cacfa341ef51dcd486.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556614.mkv",
       "type": "movie"
     },
     {
       "name": "Código Venganza (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/86baf631f7d8a617093b0d74d15d742a.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556615.mkv",
       "type": "movie"
     },
     {
       "name": "Cómo entrenar a tu dragón (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/a0a1dd68a74fd3de91716219839119e7.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556616.mkv",
       "type": "movie"
     },
     {
       "name": "Del cielo al infierno (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/09d8c655b7fde749cdbe522bc3a496d7.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556617.mkv",
       "type": "movie"
     },
     {
       "name": "Delicia (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/bd2ef3be585f97fc29936654bb378ae6.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556618.mkv",
       "type": "movie"
     },
     {
       "name": "Depredador: Tierras salvajes (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/c208d33159cc9f542b80df2b1822e695.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556619.mkv",
       "type": "movie"
     },
     {
       "name": "Desconectados 2 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/4f1364a35914748258185af201944040.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556620.mkv",
       "type": "movie"
     },
     {
       "name": "Destino final lazos de sangre (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/c98ffc836080142a7efc37f1ad806f2e.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556621.mkv",
       "type": "movie"
     },
     {
       "name": "Duplicidad de Tyler Perry (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/e222279dc52c8195429025edb36caee3.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556622.mkv",
       "type": "movie"
     },
     {
       "name": "De vuelta a la acción (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/0495e7cde7fbca836ee56d1cc8db9ba1.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556623.mkv",
       "type": "movie"
     },
     {
       "name": "Devuelvemela (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/e09aee0e08b16544f261a48d766cdeef.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556624.mkv",
       "type": "movie"
     },
     {
       "name": "Dhoom Dhaam (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/1b71861e86d6db9be32f73568ae66af0.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556625.mkv",
       "type": "movie"
     },
     {
-      "name": "divorciada 2 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "name": "casada, viuda, divorciada 2 (2025)\" tvg-logo=\"http://redworld.pro:8880/images/07f18edf856e51ed41d64a0b24d1f825.jpg\" group-title=\"⭐️Películas 2025 \",Soltera, casada, viuda, divorciada 2 (2025)",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/07f18edf856e51ed41d64a0b24d1f825.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556626.mkv",
       "type": "movie"
     },
     {
       "name": "DJ encubierto (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/43664fd70bca6dd53d20970128418b45.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556627.mkv",
       "type": "movie"
     },
     {
       "name": "Dracula (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/05d5063ceb196ebefe42b54b9ae5bf99.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556628.mkv",
       "type": "movie"
     },
     {
       "name": "Echo Valley (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/dfc80acbdae337f998355e375c71737c.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556629.mkv",
       "type": "movie"
     },
     {
       "name": "Eden (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/de79e1eb2dab696ec6112707e47d0eb7.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556630.mkv",
       "type": "movie"
     },
     {
       "name": "El abismo secreto (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/47215853b0114f5f716e2ec8952bd7f6.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556631.mkv",
       "type": "movie"
     },
     {
       "name": "Ojos de corazón (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/1386b5bf0ff9d38bd55a8d6f3ef92152.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556632.mkv",
       "type": "movie"
     },
     {
       "name": "El Banquete de Bodas (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/dae3d117217bae87ba4907270f343e6b.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556633.mkv",
       "type": "movie"
     },
     {
       "name": "El club del crimen de los jueves (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/e8c7d3fd2faa55a9ccf5fc21033a0fa6.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556634.mkv",
       "type": "movie"
     },
     {
       "name": "Inspector Zende (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/1214215dde47811af83356a848a4e476.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556635.mkv",
       "type": "movie"
     },
     {
       "name": "El contador 2 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/3d0c39022b17070d28e8f83c7e9826a0.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556636.mkv",
       "type": "movie"
     },
     {
       "name": "El corazón de mi niña (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/fcebd0fe978be0923156cb223741a0bc.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556637.mkv",
       "type": "movie"
     },
     {
       "name": "El día que la Tierra explotó: Una película de Looney Tunes (2024)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/a124e94883e26599ab0a0cc415f02806.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556638.mkv",
       "type": "movie"
     },
     {
       "name": "El elixir de la inmortalidad (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/00a1e36987cf6bab2949ff72595ade22.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556639.mkv",
       "type": "movie"
     },
     {
       "name": "El encanto del champán (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/5661a1ece9bf53c1d97597555bf000f6.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556640.mkv",
       "type": "movie"
     },
     {
       "name": "El Extraño en mi Casa (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/81969d7ecfdb1d7320c69dd04e2c6770.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556641.mkv",
       "type": "movie"
     },
     {
       "name": "El gran diluvio (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/8348652577825e3c58a84bd045d26e02.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556642.mkv",
       "type": "movie"
     },
     {
       "name": "El hombre sin memoria (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/c01ebe8ecf442e279ca0a28a9054d668.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556643.mkv",
       "type": "movie"
     },
     {
       "name": "Elio (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/b3d551f3d96e022d1258a3bb5788611e.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556644.mkv",
       "type": "movie"
     },
     {
       "name": "El jardinero (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/49c875148890db936b1b0d2c9fa724a9.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556645.mkv",
       "type": "movie"
     },
     {
       "name": "El ladrón de joyas (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/55ddfe60715d1343e8e816eca798dcd3.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556646.mkv",
       "type": "movie"
     },
     {
       "name": "El mapa que me lleva a ti (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/2c89e111db8a0eadb58ef344e6da90c9.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556647.mkv",
       "type": "movie"
     },
     {
       "name": "El Maravilloso Mago de Oz: Parte 1 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/e66629df14fe36efca701901f99ce965.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556648.mkv",
       "type": "movie"
     },
     {
       "name": "El muro negro (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/72c6341dd3c6754f799d10ec6516b11b.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556649.mkv",
       "type": "movie"
     },
     {
       "name": "El otro París (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/6770af2a0ff148f490b9d19aea5f8343.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556650.mkv",
       "type": "movie"
     },
     {
       "name": "El pádel es nuestro (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/f16edd3a8d03549ab5b24dba190036ed.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556651.mkv",
       "type": "movie"
     },
     {
       "name": "El payaso del maizal (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/e41dd042fe799ab3e543cb10d7918a55.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556652.mkv",
       "type": "movie"
     },
     {
       "name": "El testimonio de Anne Lee (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/fefa5c6d2b4f71838fee6ec3cb553f28.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556655.mkv",
       "type": "movie"
     },
     {
       "name": "El tiempo que nos queda (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/3bca9f1aaa32c794fd505d3d05593202.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556656.mkv",
       "type": "movie"
     },
     {
       "name": "El último encargo (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/33cf0ee1478cfa509291a7a7ac884452.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556657.mkv",
       "type": "movie"
     },
     {
       "name": "El Valiente (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/bfc5f46faeee6a4d4fb68ca706e3599c.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556658.mkv",
       "type": "movie"
     },
     {
       "name": "En busca de la felicidad (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/9f4ac8c03475407c67387fac534dc195.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556659.mkv",
       "type": "movie"
     },
     {
       "name": "Enemigos (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/235048f578b1ef6e20b34ff783a34cd1.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556661.mkv",
       "type": "movie"
     },
     {
       "name": "Enfrentando la oscuridad (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/4f2cb5ea82660eda5347e6ba08d1c097.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556662.mkv",
       "type": "movie"
     },
     {
       "name": "En la línea de fuego (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/a72ce89f14fbb1e6f53eadaa17c04b61.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556663.mkv",
       "type": "movie"
     },
     {
       "name": "En sueños (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/5131f79ed62b9cdbbd3f6b242ffd9ada.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556664.mkv",
       "type": "movie"
     },
     {
       "name": "En un confín del mundo (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/c3e90232688459dfb385f66c63fd4365.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556665.mkv",
       "type": "movie"
     },
     {
       "name": "Estado eléctrico (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/6d50def982f0837ba45910f0c1f484bc.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556666.mkv",
       "type": "movie"
     },
     {
       "name": "Estragos (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/927e851d9670e65850adf51f28554199.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556667.mkv",
       "type": "movie"
     },
     {
       "name": "Eternidad (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/31406b98623641c5209e03aa3da6973a.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556668.mkv",
       "type": "movie"
     },
     {
       "name": "ETERNITY (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/a1e1d6d49f525ebb05e24aaa3ce57031.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556669.mkv",
       "type": "movie"
     },
     {
       "name": "Exorcismo: El Ritual (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/9ff5a7082f6f54b8a4ffafdf36b1776f.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556670.mkv",
       "type": "movie"
     },
     {
       "name": "El Conjuro 4: Últimos ritos (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/68e124d881780fcbd071e073a0ba6df5.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556671.mkv",
       "type": "movie"
     },
     {
       "name": "Exterminio: La evolución (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/124596d4fb7fcee4c9203b28e380a797.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556672.mkv",
       "type": "movie"
     },
     {
       "name": "Extraterritorial (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/ae55dcbb804b254a500d7f02d2a5bd61.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556673.mkv",
       "type": "movie"
     },
     {
       "name": "F1 la película (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/61ce6e9ec3fa74956ba31ca58f53d9eb.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556674.mkv",
       "type": "movie"
     },
     {
       "name": "Familia en renta (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/f0e5be47bf5a89243c64002d5362e8ce.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556675.mkv",
       "type": "movie"
     },
     {
       "name": "Feliz NaviDAR con Elmo y Mark Rober (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/167909b846a4e9217ca06e2cde8f91c9.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556676.mkv",
       "type": "movie"
     },
     {
       "name": "Fight or Flight (Sicarios en el aire) (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/d30db86191bd7689b4aef5ec5fe6c8b1.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556677.mkv",
       "type": "movie"
     },
     {
       "name": "Five Nights at Freddy's 2 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/3b61cc75377cdf086cdbb7f708e4cc10.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556678.mkv",
       "type": "movie"
     },
     {
       "name": "Frankenstein (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/9bd30bef8d521f46100e3b56d5e515ac.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556679.mkv",
       "type": "movie"
     },
     {
       "name": "Freaky Tales (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/2381e47ef9b6c6829df181719c183175.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556680.mkv",
       "type": "movie"
     },
     {
       "name": "¡Armados! (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/d5affcc3cda7b788ef8afe4b6d1b1d0d.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556681.mkv",
       "type": "movie"
     },
     {
       "name": "G20 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/a5a46ddc9526e4ac1d164b71790016a1.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556682.mkv",
       "type": "movie"
     },
     {
       "name": "Gatillero (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/b96640f55067dbeef844a440fa33cdad.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556683.mkv",
       "type": "movie"
     },
     {
       "name": "Good Boy: Confía en su instinto (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/89f024f89e672fa77d4adb45b639cb8b.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556684.mkv",
       "type": "movie"
     },
     {
       "name": "Demon Slayer: Kimetsu no Yaiba Castillo infinito (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/0a38bffb0f48688739fe27afa9397e9a.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556685.mp4",
       "type": "movie"
     },
     {
       "name": "Happy Gilmore 2 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/1c22e14aece8c25eeadf5551a4cb9533.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556686.mkv",
       "type": "movie"
     },
     {
       "name": "Harta (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/ab9e9cd0cb5a9997419c8201558e411c.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556687.mkv",
       "type": "movie"
     },
     {
       "name": "Heart Eyes (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/ab9e9cd0cb5a9997419c8201558e411c.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556688.mkv",
       "type": "movie"
     },
     {
       "name": "Hedda (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/fcaa2fd90fce23d5fcb37d33a06249c6.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556689.mkv",
       "type": "movie"
     },
     {
-      "name": "La Película (2025)",
-      "category": "⭐️Películas 2025 ",
+      "name": "La Película (2025)\" tvg-logo=\"http://redworld.pro:8880/images/0f60a5b9effb85a11837bff3360a3f84.jpg\" group-title=\"⭐️Películas 2025 \",Henry Danger, La Película (2025)",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/0f60a5b9effb85a11837bff3360a3f84.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556690.mkv",
       "type": "movie"
     },
     {
       "name": "Holland (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/9c09beab28710e8487f1c21a8204cb16.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556691.mkv",
       "type": "movie"
     },
     {
       "name": "Hombre lobo (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/caa326068d15d9db139e6d37fd69f8a6.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556692.mkv",
       "type": "movie"
     },
     {
-      "name": "malo... ¡Muy malo! (2025)",
-      "category": "⭐️Películas 2025 ",
+      "name": "horrible, malo... ¡Muy malo! (2025)\" tvg-logo=\"http://redworld.pro:8880/images/fd029bd53ac1833c003f6f56189c1f7d.jpg\" group-title=\"⭐️Películas 2025 \",Alexander y un viaje terrible, horrible, malo... ¡Muy malo! (2025)",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/fd029bd53ac1833c003f6f56189c1f7d.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556693.mkv",
       "type": "movie"
     },
     {
       "name": "La huésped (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/75d437b2b7c8c1286611066b449a9855.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556694.mkv",
       "type": "movie"
     },
     {
       "name": "Instintos (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/d1c51d0601fba9a00179fbbf66cd92ff.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556695.mkv",
       "type": "movie"
     },
     {
       "name": "Jefes de Estado (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/f700c04b0c6aa0d1d49bdf808db0bed8.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556696.mkv",
       "type": "movie"
     },
     {
       "name": "Jerarquía (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/14aed075161f75a2cc9e9ddc43662628.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556697.mkv",
       "type": "movie"
     },
     {
       "name": "El Robo Perfecto: Pantera (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/02cc4894bd6ff65b67507846840df77c.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556698.mkv",
       "type": "movie"
     },
     {
       "name": "Un día fuera de control (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/6bb697910f0f65c45459bdb25b6117e0.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556699.mkv",
       "type": "movie"
     },
     {
       "name": "Juegos de Seducción (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/4dd8acb469fee6bffac84f529514caeb.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556700.mkv",
       "type": "movie"
     },
     {
       "name": "Juego sucio (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/aee84a948335509bf01db565b71c7026.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556701.mkv",
       "type": "movie"
     },
     {
-      "name": "June (2025)",
-      "category": "⭐️Películas 2025 ",
+      "name": "June (2025)\" tvg-logo=\"http://redworld.pro:8880/images/d6cde04b699d5234cbd8eb4c0c667435.jpg\" group-title=\"⭐️Películas 2025 \",Adiós, June (2025)",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/d6cde04b699d5234cbd8eb4c0c667435.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556702.mkv",
       "type": "movie"
     },
     {
       "name": "Jurassic World: Renace (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/7024a7ceb36bcb0839ca68e0fe0eba98.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556703.mkv",
       "type": "movie"
     },
     {
       "name": "K.O. (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/794e2402fbe91816e00cee4210f494b2.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556704.mkv",
       "type": "movie"
     },
     {
       "name": "Karate Kid: Leyendas (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/d46a8f4fbc0a299d6bd25e206097848f.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556705.mkv",
       "type": "movie"
     },
     {
       "name": "Compañera perfecta (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/c2dd0d56951d6f4a917ca3883dce59fd.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556706.mkv",
       "type": "movie"
     },
     {
       "name": "La Astronauta (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/5c3a3e0df492e6c5c56f07f916641b06.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556707.mkv",
       "type": "movie"
     },
     {
       "name": "La bala perdida 3 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/6dc2d1ea5fdb4c9b9d280ad209ec89fa.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556708.mkv",
       "type": "movie"
     },
     {
       "name": "La banda de ladrones del oro (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/bf21cde57eb711a5e7d70feec15472aa.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556709.mkv",
       "type": "movie"
     },
     {
       "name": "Laberinto en Llamas (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/8f66f719f23244fa261a22dc101e9af6.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556710.mkv",
       "type": "movie"
     },
     {
       "name": "La boda de mi madre (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/6c746277f94f0fecc5932c28792e0d3f.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556711.mkv",
       "type": "movie"
     },
     {
       "name": "La calle del terror: La reina del baile (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/720ee3f03ed074f117ed911e4c7c6a2f.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556712.mkv",
       "type": "movie"
     },
     {
       "name": "La chica más hermosa del mundo (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/ebbcb2c8fec1384e893498fd86a5988e.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556713.mkv",
       "type": "movie"
     },
     {
       "name": "La Cita (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/3ddfe9068eec2ff331baeca97bcba2c5.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556714.mkv",
       "type": "movie"
     },
     {
       "name": "La conductora (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/a9e859bb373b8c5e0f92fbbc65e1314b.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556715.mkv",
       "type": "movie"
     },
     {
       "name": "La Dolce Villa (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/5c3395170b39309f7b461fb4f62afbd0.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556716.mkv",
       "type": "movie"
     },
     {
       "name": "La Educación de Polly McClusky (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/e525074caf17a16772b8cbf560235621.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556717.mkv",
       "type": "movie"
     },
     {
       "name": "La Empleada (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/9d20789d78dfb99d18a4153bde739675.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556718.mkv",
       "type": "movie"
     },
     {
       "name": "La evaluación (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/41375709bad70dcc05a8df08496b6548.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556719.mkv",
       "type": "movie"
     },
     {
       "name": "La fuente de la juventud (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/e49ecc01009c143e3efc42b0e873a5a4.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556720.mkv",
       "type": "movie"
     },
     {
       "name": "La mano que mece la cuna (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/ed99679dfb621e8461714892e4e17dd9.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556721.mkv",
       "type": "movie"
     },
     {
       "name": "La Máquina: The Smashing Machine (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/4930e10c9658b5ffba9954da5ffc2e40.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556722.mkv",
       "type": "movie"
     },
     {
       "name": "La más fan (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/5902aa613092e695dcf2d9434176ed93.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556723.mkv",
       "type": "movie"
     },
     {
       "name": "La mujer de la fila (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/2c79ba02a7b97858e172da130493a6bd.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556724.mkv",
       "type": "movie"
     },
     {
       "name": "La mujer del camarote 10 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/ca7588b368c0cbfeb1839169eb42b83d.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556725.mkv",
       "type": "movie"
     },
     {
       "name": "La noche siempre llega (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/d5d1493da8351bd71ea9cc689175b89c.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556726.mkv",
       "type": "movie"
     },
     {
       "name": "La Ola (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/9866dcb0a785405fe50f2cdbdb35261d.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556727.mkv",
       "type": "movie"
     },
     {
       "name": "La otra boda (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/95665447412989222cfcadf3fd5252fe.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556728.mkv",
       "type": "movie"
     },
     {
       "name": "La partida de go (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/c8192fb9fb912948d82ab31512c998bd.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556729.mkv",
       "type": "movie"
     },
     {
       "name": "La Persecucion (2024)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/f51cbb58030379df699c1cd5377b12a5.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556731.mkv",
       "type": "movie"
     },
     {
       "name": "La primera nevada en Fraggle Rock (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/f68df3ef9fc8d61ab28725bad0b79118.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556732.mkv",
       "type": "movie"
     },
     {
       "name": "Larissa: La otra cara de Anitta (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/b48e400e88699430852b1ab8aa053d5a.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556733.mkv",
       "type": "movie"
     },
     {
       "name": "Las guerreras k-pop (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/bb0f1d620a9756c5f6bf024b8cf7a95f.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556734.mkv",
       "type": "movie"
     },
     {
       "name": "La Ultima Batalla (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/c17d3dbaed3aa2bbaade0f886812fb9f.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556735.mkv",
       "type": "movie"
     },
     {
       "name": "La Vida De Chuck (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/4ab9d056c3362262d1cdad2a54384e2a.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556736.mkv",
       "type": "movie"
     },
     {
       "name": "La vieja guardia 2 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/d4c381d4dc47bbf6ccbeaeb481e7c9a7.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556737.mkv",
       "type": "movie"
     },
     {
       "name": "La viuda negra (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/2cd95a01cf9d6834d8fb4ac22daf799b.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556738.mkv",
       "type": "movie"
     },
     {
       "name": "Licencia para robar (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/d530aa937597b77d7720cc32ecdd57e3.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556739.mkv",
       "type": "movie"
     },
     {
       "name": "Limpia (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/873ffed477325d97e0adb4d863bfed5d.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556740.mkv",
       "type": "movie"
     },
     {
       "name": "Llamada a medianoche (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/8d7d0ec0ffa47dcd96104ea540893ea8.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556741.mkv",
       "type": "movie"
     },
     {
       "name": "Lo mejor del mundo (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/f4fbd043a10f6be9c7d89d9451c5c70f.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556742.mkv",
       "type": "movie"
     },
     {
       "name": "Lo que le falta a esta estrella (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/362b7b10e5f927382a13a0e5c3ad199c.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556743.mkv",
       "type": "movie"
     },
     {
       "name": "Los Cretinos (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/8c54858da25a02cfaf3bfab32afa000d.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556744.mkv",
       "type": "movie"
     },
     {
       "name": "Los 4 Fantásticos: Primeros pasos (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/455fff215e00b641d4e39fbcbb4d9cf7.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556745.mkv",
       "type": "movie"
     },
     {
       "name": "Los dos hemisferios de Lucca (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/218db73624ee02ac9b264f6b27dd5ca8.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556746.mkv",
       "type": "movie"
     },
     {
       "name": "Pecadores (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/32c13aaebcdc4f328c216c5c2073f367.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556748.mkv",
       "type": "movie"
     },
     {
       "name": "Los Roses (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/87e43f1cf81bbf564acb0b4454a39204.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556749.mkv",
       "type": "movie"
     },
     {
       "name": "Los tipos malos 2 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/fb0dfced8e77e7412b8b307f17372cd4.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556750.mkv",
       "type": "movie"
     },
     {
       "name": "Luna de miel con mamá (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/eda6e3891f5979274b960c77d45b111e.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556751.mkv",
       "type": "movie"
     },
     {
       "name": "Líbralos Del Mal (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/58ef822e8bf45f5b9bacff25f7d150e5.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556752.mkv",
       "type": "movie"
     },
     {
       "name": "M3GAN 2.0 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/1da3c9f2ee32ed326bc9891c94c1e658.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556753.mkv",
       "type": "movie"
     },
     {
       "name": "Maa (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/2497d6c9b255191b2e7d020322f2f4e4.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556754.mkv",
       "type": "movie"
     },
     {
       "name": "Mala influencia (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/4bc8b1d22f6918aa11a4ed30aa6e780d.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556755.mkv",
       "type": "movie"
     },
     {
       "name": "Maldita suerte (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/47405254e76c676cefc445bc4cb91938.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556756.mkv",
       "type": "movie"
     },
     {
       "name": "Mango (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/edb8eeb1598f4b2d3f82d8c8768d8c59.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556757.mkv",
       "type": "movie"
     },
     {
       "name": "Mantis (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/5c03e36831960e7d2bb03259b4e23d86.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556758.mkv",
       "type": "movie"
     },
     {
       "name": "Marty Supremo (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/b25b750bc82a7df98ad1b6dfd3783eba.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556759.mkv",
       "type": "movie"
     },
     {
       "name": "Match: La reina de las apps de citas (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/140f592e5756edb13d0f26c5c4fa1c54.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556760.mkv",
       "type": "movie"
     },
     {
       "name": "Amores materialistas (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/5f7d6d6a85305e8f0afc66addc978eb9.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556761.mkv",
       "type": "movie"
     },
     {
       "name": "Memorias de un Verano (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/816555460e852e15730291971b640ba4.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556762.mkv",
       "type": "movie"
     },
     {
       "name": "Mensaje en una botella (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/e333acb5b94152cb00bba7447c477b9c.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556763.mkv",
       "type": "movie"
     },
     {
       "name": "Merv (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/830a613d96d9a651876772485831121c.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556764.mkv",
       "type": "movie"
     },
     {
       "name": "Mi año en Oxford (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/a742b6000bdf968321ddd4be026323ca.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556765.mkv",
       "type": "movie"
     },
     {
       "name": "Mickey 17 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/117ec7d133f94c4a0523d24415249da8.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556766.mkv",
       "type": "movie"
     },
     {
       "name": "Mikaela (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/1b93331bca3fb6520e8f27c1cb3fbaee.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556767.mkv",
       "type": "movie"
     },
     {
       "name": "Mi lista de deseos (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/316aab3c132b0037577be246b4efd799.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556768.mkv",
       "type": "movie"
     },
     {
       "name": "Mis 84 m² (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/83e18e9b4832174e39a704148737a820.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556769.mkv",
       "type": "movie"
     },
     {
       "name": "Misión: Imposible - La sentencia final (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/1e94115faad72e19f65dcd7267245894.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556770.mkv",
       "type": "movie"
     },
     {
       "name": "Mr. K (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/7850801ead30a397610ea8fd28c7f52d.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556771.mkv",
       "type": "movie"
     },
     {
       "name": "Muerte en invierno (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/1ad88659e6b78466e414f3d7820a4ba8.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556772.mkv",
       "type": "movie"
     },
     {
       "name": "Nadie 2 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/729875922da54422c43e7bd87e9281eb.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556773.mkv",
       "type": "movie"
     },
     {
-      "name": "no (2025)",
-      "category": "⭐️Películas 2025 ",
+      "name": "no (2025)\" tvg-logo=\"http://redworld.pro:8880/images/2b79a52c277b52ddb74a49851c56e7b2.jpg\" group-title=\"⭐️Películas 2025 \",Honey, no (2025)",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/2b79a52c277b52ddb74a49851c56e7b2.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556774.mkv",
       "type": "movie"
     },
     {
       "name": "Until Dawn: Noche de terror (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/8a30801e105359d68a5e27f41b263ceb.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556775.mkv",
       "type": "movie"
     },
     {
       "name": "No me sigas (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/4d4e3392f448852b365bf04fdf74fe68.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556776.mkv",
       "type": "movie"
     },
     {
       "name": "Noviembre (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/81cf1d4dcc1a7e30a3aa5b63637bd326.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556777.mkv",
       "type": "movie"
     },
     {
       "name": "Novocaine sin dolor (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/0a33682fe3bebfe92069fb403b2dcdab.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556778.mkv",
       "type": "movie"
     },
     {
       "name": "Nuestros tiempos (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/3a94dfb85aa8585f54042871b0c62507.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556779.mkv",
       "type": "movie"
     },
     {
       "name": "Nuremberg: El Juicio Del Siglo (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/d92b0fd3726872af398b1bed7dfd598b.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556780.mkv",
       "type": "movie"
     },
     {
       "name": "O'Dessa (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/a4f91568cba72c9eabff2c6e6df7ca8f.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556781.mkv",
       "type": "movie"
     },
     {
       "name": "One Chicago Crossover Event",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/c37514e79f5d5716d60965cf3ce91cd9.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556782.mkv",
       "type": "movie"
     },
     {
       "name": "Oni-Goroshi: Ciudad de los demonios (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/3fb4063f9a265191fc18c67bda330d64.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556783.mkv",
       "type": "movie"
     },
     {
       "name": "Osiris (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/3041ea1a633d3126c9cbcb213e6a5765.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556784.mkv",
       "type": "movie"
     },
     {
       "name": "Otro pequeño favor (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/50d3718c492c837100db2af959eafe6f.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556785.mkv",
       "type": "movie"
     },
     {
       "name": "Papá x dos (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/728b5e43fce9f0a006c990a582583dea.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556786.mkv",
       "type": "movie"
     },
     {
       "name": "Parking (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/97a087fa4c1beabe82ddbc9a0481df61.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556787.mkv",
       "type": "movie"
     },
     {
       "name": "Peter Pan: Pesadilla  en la Tierra del Nunca Jamás (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/4383f6ec88572e05bef84bf5d039f4f6.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556788.mkv",
       "type": "movie"
     },
     {
       "name": "Pitufos (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/bd7c8c16cd6a817305ca0ea2752f5e36.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556789.mkv",
       "type": "movie"
     },
     {
       "name": "Plan familiar 2 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/eb43b676a0080c2c01dcf58d7f6b52be.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556790.mkv",
       "type": "movie"
     },
     {
       "name": "Policán (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/57f56073ad90e1db768941e086620da3.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556791.mkv",
       "type": "movie"
     },
     {
       "name": "Popeye the Slayer Man (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/e4a1d117876b3be99014b195f242027c.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556792.mkv",
       "type": "movie"
     },
     {
       "name": "Por el mal camino (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/e7a8a62c886cdff7ab748357b1f14a7e.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556793.mkv",
       "type": "movie"
     },
     {
       "name": "Depredador: Cazador de asesinos (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/ae7ae77dd090084e820a51c0423afdc8.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556794.mkv",
       "type": "movie"
     },
     {
       "name": "Presence (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/9b462adea1447831465b3ba0a6d8017f.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556795.mkv",
       "type": "movie"
     },
     {
       "name": "Presencia (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/133c8b717f4983ad0fa019ff506e4199.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556796.mkv",
       "type": "movie"
     },
     {
       "name": "Prisionero de guerra (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/403a2f7807f76c86fc1a60815cc2f4f9.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556797.mkv",
       "type": "movie"
     },
     {
       "name": "Puñales por la espalda- De entre los muertos (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/59bcbd4090ee3c15a68705ff873d60af.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556798.mkv",
       "type": "movie"
     },
     {
       "name": "Pánico en el tren bala (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/f28cb02523f6290f1f13f17904d27426.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556799.mkv",
       "type": "movie"
     },
     {
-      "name": "Sofía! (2025)",
-      "category": "⭐️Películas 2025 ",
+      "name": "Sofía! (2025)\" tvg-logo=\"http://redworld.pro:8880/images/cc8ba13138e985b5e12955b378a0678b.jpg\" group-title=\"⭐️Películas 2025 \",¡Qué Huevos, Sofía! (2025)",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/cc8ba13138e985b5e12955b378a0678b.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556800.mkv",
       "type": "movie"
     },
     {
       "name": "Refugio mortal (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/67427e00fef4d980b3f0eabe1f61fd64.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556801.mkv",
       "type": "movie"
     },
     {
       "name": "Regalo maldito (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/90e6184eb2525911ede054277e467c1d.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556802.mkv",
       "type": "movie"
     },
     {
       "name": "iRehén (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/45902681c8494f2fe969d45e2026cb3d.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556803.mkv",
       "type": "movie"
     },
     {
       "name": "Rescate en las alturas (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/4d4962a37f18719c92ec93ef1127f13d.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556804.mkv",
       "type": "movie"
     },
     {
       "name": "Rescate implacable (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/0eb303e3e8e3a5e4f03d2b8f6e2e50c2.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556805.mkv",
       "type": "movie"
     },
     {
       "name": "Retrato de un amor a ciegas (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/e33802de5bb75b10bcc9bd116d7db251.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556806.mkv",
       "type": "movie"
     },
     {
       "name": "Revelación (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/e5a2fab18effb54ead86cf8a99dcea50.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556807.mkv",
       "type": "movie"
     },
     {
       "name": "Rey del ring (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/efdce8acd4b693670b77868d941a2088.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556808.mkv",
       "type": "movie"
     },
     {
       "name": "Riesgo bajo cero: Venganza (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/14edd1c3608762a74d2bdb98b7703871.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556809.mkv",
       "type": "movie"
     },
     {
       "name": "Rust: La Ley Del Oeste (2024)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/69a89f7985edc4daaef0bef1cd622746.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556810.mkv",
       "type": "movie"
     },
     {
       "name": "Saint Catherine (2024)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/bee4f4299f917dc051e32c00078e19f7.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556811.mkv",
       "type": "movie"
     },
     {
       "name": "Mantenimiento requerido (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/6a860908a1873da1fb7f5556e36c7fe6.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556812.mkv",
       "type": "movie"
     },
     {
       "name": "Shadow Force: Sentencia de muerte (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/5c92be49b1c634c7c448102167be076c.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556813.mkv",
       "type": "movie"
     },
     {
-      "name": "sin duda (2025)",
-      "category": "⭐️Películas 2025 ",
+      "name": "sin duda (2025)\" tvg-logo=\"http://redworld.pro:8880/images/cff2059502c59afc97b6625234465cdf.jpg\" group-title=\"⭐️Películas 2025 \",Ricos, sin duda (2025)",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/cff2059502c59afc97b6625234465cdf.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556814.mkv",
       "type": "movie"
     },
     {
       "name": "Sisu: Camino a la venganza (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/6d68bac4ada7823ef739ed903c82f0d3.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556815.mkv",
       "type": "movie"
     },
     {
       "name": "Soy Frankelda (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/98a14247b4b67092f51ffbaba0d889c8.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556816.mkv",
       "type": "movie"
     },
     {
       "name": "Springsteen: Música de ninguna parte (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/5c4a5483e9e753eef6d9c613af236515.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556817.mkv",
       "type": "movie"
     },
     {
       "name": "Stand Your Ground (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/f96ee23e26898fbca9f8db1b8d5e0ac4.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556818.mkv",
       "type": "movie"
     },
     {
       "name": "Star Trek: Sección 31 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/12254082d58f055ba628e6ca83eae689.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556819.mkv",
       "type": "movie"
     },
     {
       "name": "Steve (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/d7a88314da3b5a601e31869c8897a4bf.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556820.mkv",
       "type": "movie"
     },
     {
       "name": "Sueños de trenes (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/0deee93618bcebeda16f4742f948cef0.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556821.mkv",
       "type": "movie"
     },
     {
       "name": "Teléfono negro 2 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/eb8ba28d86dc1efdd4685cb222facd51.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556823.mkv",
       "type": "movie"
     },
     {
       "name": "Terror en Shelby Oaks (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/11e4d871be95078ee68b3b6b353dd6cf.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556825.mkv",
       "type": "movie"
     },
     {
       "name": "The Alto Knights: Mafia y poder (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/ceeb2df6b8d8e2eb3af887874dd24068.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556826.mkv",
       "type": "movie"
     },
     {
       "name": "The Furious (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/d839adf243db2fdd48fb2fcd18c44035.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556827.mkv",
       "type": "movie"
     },
     {
       "name": "El Último Rodeo (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/57703a244e70df6b87956b5c850f0615.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556828.mkv",
       "type": "movie"
     },
     {
       "name": "El mono (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/9a8a4e933c8c8c92e2f13b60fb36faf6.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556829.mkv",
       "type": "movie"
     },
     {
       "name": "La hermandad silenciosa (2024)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/33317deae8d8c07f2f15149bff4d4525.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556830.mkv",
       "type": "movie"
     },
     {
       "name": "Escapada de espanto (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/793fc531512951f76d41f8dfd11b6e04.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556831.mkv",
       "type": "movie"
     },
     {
       "name": "Invencible: Un niño fuera de serie (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/6d33b4c8ce2db667c49a589741bf751a.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556832.mkv",
       "type": "movie"
     },
     {
       "name": "The Witcher: Sirenas de las profundidades (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/ee4c62a8f51fc0955953a8c4a5e5c6b1.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556833.mkv",
       "type": "movie"
     },
     {
       "name": "Thunderbolts* (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/77163522b34e59c383198ffcd4ba53f3.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556834.mkv",
       "type": "movie"
     },
     {
       "name": "Tierras Perdidas (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/837f53e06ee81ca7678333f348d782a2.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556835.mkv",
       "type": "movie"
     },
     {
       "name": "Tiger: Tanque de guerra (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/6df2f36822bcffd8bcd0d6cfe991c2cf.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556836.mkv",
       "type": "movie"
     },
     {
       "name": "Todo de ti (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/9cfd3804c73e2fd5e9337d662e518581.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556837.mkv",
       "type": "movie"
     },
     {
       "name": "Todos te quieren cuando has muerto (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/767dc271d64a047051ade73f09383f9b.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556838.mkv",
       "type": "movie"
     },
     {
       "name": "Together: Juntos hasta la muerte (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/8afd7521968d77370caa772cd64fbad7.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556839.mkv",
       "type": "movie"
     },
     {
       "name": "Tonterías de amor (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/b2a3677e2c457c62154570135ed2b29b.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556840.mkv",
       "type": "movie"
     },
     {
       "name": "Trol 2 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/f401c2b38e1d4024db488af20ba4db13.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556841.mkv",
       "type": "movie"
     },
     {
       "name": "TRON: Ares (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/4bd40e2e0ed92192bb7f1522f4ce2a09.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556842.mkv",
       "type": "movie"
     },
     {
       "name": "Una boda en las Bahamas con Madea (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/b00acb403c8649cec825f7e9f6cac999.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556843.mkv",
       "type": "movie"
     },
     {
       "name": "Una casa de dinamita (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/374f32627595f3cc4965b83f0e9f0c6b.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556844.mkv",
       "type": "movie"
     },
     {
       "name": "Una historia de amor en Copenhague (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/0e88a8910c7b568233e364a23cad77e4.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556845.mkv",
       "type": "movie"
     },
     {
       "name": "Una muerte antes de una boda (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/5fa494f6a21c84e1e1d0b8ff6f93815f.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556846.mkv",
       "type": "movie"
     },
     {
       "name": "Una muerte silenciosa (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/aae75dd7dd49f63a52858ea7b6ef9c7a.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556847.mkv",
       "type": "movie"
     },
     {
       "name": "Una película de Minecraft (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/7cfada63e6705bdf31676199cbb3cdc6.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556848.mkv",
       "type": "movie"
     },
     {
       "name": "Un buen ladrón (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/a8aaa75fb45686bfd2800b57cc09a2ca.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556849.mkv",
       "type": "movie"
     },
     {
       "name": "Un Cuento Oscuro (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/8b62961ca4d45b1998276ff154f90595.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556850.mkv",
       "type": "movie"
     },
     {
-      "name": "un deseo (2025)",
-      "category": "⭐️Películas 2025 ",
+      "name": "un deseo (2025)\" tvg-logo=\"http://redworld.pro:8880/images/1840d054a3b7829c196948881dfdd925.jpg\" group-title=\"⭐️Películas 2025 \",Dos mundos, un deseo (2025)",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/1840d054a3b7829c196948881dfdd925.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556851.mkv",
       "type": "movie"
     },
     {
       "name": "Uno de esos días (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/fecb5e001fd4ec91204556ecc80c3bbd.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556852.mkv",
       "type": "movie"
     },
     {
       "name": "Un fantasma en la batalla (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/a145cc5af9233808dd96596f991fd910.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556853.mkv",
       "type": "movie"
     },
     {
       "name": "Un hombre abandonado (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/322b8836422e08a4039e0d8fd08eacaf.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556854.mkv",
       "type": "movie"
     },
     {
       "name": "Un Mejor Papá (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/dd31fc9c442d70000f85534e4f9eb424.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556855.mkv",
       "type": "movie"
     },
     {
       "name": "V/H/S/Halloween (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/0fca28b5393c043ca90dbc0b0b55f03f.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556857.mkv",
       "type": "movie"
     },
     {
       "name": "Verano infernal (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/eeebe75890c6aa03e8bac458c8deffb5.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556858.mkv",
       "type": "movie"
     },
     {
       "name": "Verdad y traición (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/5333ba09cf6b38a4f3d2d83c134bb199.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556859.mkv",
       "type": "movie"
     },
     {
       "name": "Warfare- Tiempo de guerra (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/708159a3d65474f00a29c2cf422ec5bc.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556860.mkv",
       "type": "movie"
     },
     {
       "name": "Ziam (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/30bb255605d216c76e1e088184d8391b.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556861.mkv",
       "type": "movie"
     },
     {
       "name": "Z-O-M-B-I-E-S 4: El origen de los vampiros (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/4711e8500083d1a3460327edf7444b5a.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556862.mkv",
       "type": "movie"
     },
     {
       "name": "Zootopia 2 (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/3b73710e7125f2ddaea9611f45ddfebc.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556863.mkv",
       "type": "movie"
     },
     {
       "name": "¿Quién es Luigi Mangione? (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/13f1ec72abcbf1752e6eef3edd182c85.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556864.mkv",
       "type": "movie"
     },
     {
       "name": "¿Y dónde está el policía? (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/5383da44efa897588dfada57c6e7304b.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/556865.mkv",
       "type": "movie"
@@ -4167,7 +5071,7 @@
       "type": "movie"
     },
     {
-      "name": "su novia y yo (2026)",
+      "name": "su novia y yo (2026)\" tvg-logo=\"http://redworld.pro:8880/images/343143ed296857e7efa7df542433148b.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Mi mejor amigo, su novia y yo (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/343143ed296857e7efa7df542433148b.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/557258.mp4",
@@ -4384,7 +5288,7 @@
       "type": "movie"
     },
     {
-      "name": "boda (2026)",
+      "name": "amor, boda (2026)\" tvg-logo=\"http://redworld.pro:8880/images/24e86ea4312107ffc99ff03ee1f5bd65.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Amor, amor, boda (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/24e86ea4312107ffc99ff03ee1f5bd65.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/559267.mp4",
@@ -4798,7 +5702,7 @@
     },
     {
       "name": "Poseida en el Desierto (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/95af58e37c08400d7da08dc56c0649f2.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/560008.mp4",
       "type": "movie"
@@ -4867,7 +5771,7 @@
       "type": "movie"
     },
     {
-      "name": "la película: Yoshiwara en llamas (2026)",
+      "name": "la película: Yoshiwara en llamas (2026)\" tvg-logo=\"http://redworld.pro:8880/images/b31b37fd4f52b6d3c1176a1dee88a68f.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Gintama, la película: Yoshiwara en llamas (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/b31b37fd4f52b6d3c1176a1dee88a68f.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/560229.mp4",
@@ -4888,7 +5792,7 @@
       "type": "movie"
     },
     {
-      "name": "la breakdancer viral (2026)",
+      "name": "la breakdancer viral (2026)\" tvg-logo=\"http://redworld.pro:8880/images/56ef45e6a865676b28382dafb2b64f90.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Al descubierto: Raygun, la breakdancer viral (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/56ef45e6a865676b28382dafb2b64f90.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/560824.mp4",
@@ -4916,7 +5820,7 @@
       "type": "movie"
     },
     {
-      "name": "te amo (2026)",
+      "name": "te amo (2026)\" tvg-logo=\"http://redworld.pro:8880/images/7d07252fbc740db33f60a16e283d07ef.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Te extraño, te amo (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/7d07252fbc740db33f60a16e283d07ef.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/560930.mp4",
@@ -4973,14 +5877,14 @@
     },
     {
       "name": "Anémona (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/036db1bfe4a475933ac982e1f013f994.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/561385.mp4",
       "type": "movie"
     },
     {
       "name": "Kangaroo: Una Aventura en Australia (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/687d63bf125b50ad59270ed3c409e550.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/561386.mp4",
       "type": "movie"
@@ -5064,7 +5968,7 @@
     },
     {
       "name": "Volcán: Fuego bajo tierra (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/1fadde808831e3759c096f8b504b9170.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/561513.mp4",
       "type": "movie"
@@ -5105,7 +6009,7 @@
       "type": "movie"
     },
     {
-      "name": "entonces? (2026)",
+      "name": "entonces? (2026)\" tvg-logo=\"http://redworld.pro:8880/images/fed36ee50b7178f8c590ed029ff624fe.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",¿Por qué me casé, entonces? (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/fed36ee50b7178f8c590ed029ff624fe.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/561519.mp4",
@@ -5113,7 +6017,7 @@
     },
     {
       "name": "Aniversario (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/efbab350ddb95286ed50a7638644e205.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/561555.mp4",
       "type": "movie"
@@ -5148,7 +6052,7 @@
     },
     {
       "name": "La chica que lloraba perlas (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/03eb112e77663b395f1b91ccee460265.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/561602.mp4",
       "type": "movie"
@@ -5162,7 +6066,7 @@
     },
     {
       "name": "Érase una vez en un Ring (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/cdc59d14f7bd9b556ea400375b87af77.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/561614.mp4",
       "type": "movie"
@@ -5175,7 +6079,7 @@
       "type": "movie"
     },
     {
-      "name": "equipo (2026)",
+      "name": "equipo (2026)\" tvg-logo=\"http://redworld.pro:8880/images/5c4b77bbfb03014c122e1fe7aefcccde.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Gracias, equipo (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/5c4b77bbfb03014c122e1fe7aefcccde.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/561616.mp4",
@@ -5225,14 +6129,14 @@
     },
     {
       "name": "Tiburón blanco: La bestia del mar (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/f6c2ccb9803e111bef98332670698554.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/562342.mp4",
       "type": "movie"
     },
     {
       "name": "Lector omnisciente: La profecía (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/1384c37773c52b1124231b45e4ef4ef5.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/562343.mp4",
       "type": "movie"
@@ -5504,8 +6408,8 @@
       "type": "movie"
     },
     {
-      "name": "13 Noches (2025)",
-      "category": "⭐️Películas 2025 ",
+      "name": "13 Noches (2025)\" tvg-logo=\"http://redworld.pro:8880/images/03b039f15ff4ec6c1473299052ecf9f3.jpg\" group-title=\"⭐️Películas 2025 \",13 Dias, 13 Noches (2025)",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/03b039f15ff4ec6c1473299052ecf9f3.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/564644.mp4",
       "type": "movie"
@@ -5610,7 +6514,7 @@
     },
     {
       "name": "La resistencia invisible (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/ef967326d2443d1f0d43e216966d47c0.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/565711.mp4",
       "type": "movie"
@@ -5757,7 +6661,7 @@
     },
     {
       "name": "La aventura en el tiempo de Bob y Patricio (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/f488d1607138093acda6fd0340091728.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/567076.mp4",
       "type": "movie"
@@ -5770,7 +6674,7 @@
       "type": "movie"
     },
     {
-      "name": "¿dónde estás? (2026)",
+      "name": "¿dónde estás? (2026)\" tvg-logo=\"http://redworld.pro:8880/images/279cbab7ef15e2e5ddf80dbfb696c8b4.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Emily, ¿dónde estás? (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/279cbab7ef15e2e5ddf80dbfb696c8b4.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/567078.mp4",
@@ -5827,7 +6731,7 @@
     },
     {
       "name": "Hold the Fort (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/0d9611277f34e80e4165e8a6654b759f.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/567180.mp4",
       "type": "movie"
@@ -5855,14 +6759,14 @@
     },
     {
       "name": "Murder Mouse: Parque de la muerte (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/6f9a3c814b8efae385cfc2c0b9a99e12.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/567398.mp4",
       "type": "movie"
     },
     {
       "name": "MAMUT: El regreso de los dinosaurios (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/f77b93d4dddcdfec36d571b735d99ded.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/567399.mp4",
       "type": "movie"
@@ -5875,7 +6779,7 @@
       "type": "movie"
     },
     {
-      "name": "pero un poco mejor (2026)",
+      "name": "pero un poco mejor (2026)\" tvg-logo=\"http://redworld.pro:8880/images/38cd4d06178789d004f085fb7ccfdf03.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Nosotros, pero un poco mejor (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/38cd4d06178789d004f085fb7ccfdf03.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/567401.mp4",
@@ -5925,21 +6829,21 @@
     },
     {
       "name": "La sangre del Exorcista (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/82e4339b3cea3805c33e003bfcfa7b71.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/567820.mp4",
       "type": "movie"
     },
     {
       "name": "Rosario: Herencia Maldita (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/100ffd9a87729b561d7f814d32c0b458.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/567821.mp4",
       "type": "movie"
     },
     {
       "name": "Hogar Dulce Hogar: Renacimiento (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/0a68d12333117970a2f6f4920cb75b6f.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/567822.mp4",
       "type": "movie"
@@ -6142,7 +7046,7 @@
     },
     {
       "name": "Ne Zha 2: El Renacer del Alma (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/c0c6de0b348712c31b51ad229c19bfd5.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/568451.mp4",
       "type": "movie"
@@ -6275,7 +7179,7 @@
     },
     {
       "name": "Saltamontes (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/cca6cf0c687a333d978c763390fe9c42.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/568657.mp4",
       "type": "movie"
@@ -6317,7 +7221,7 @@
     },
     {
       "name": "Melodía de un amor secreto (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/5a551cd78f719634a8a2f1f5380ae430.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/569234.mp4",
       "type": "movie"
@@ -6512,7 +7416,7 @@
       "type": "movie"
     },
     {
-      "name": "Charlie Brown (2003)",
+      "name": "Charlie Brown (2003)\" tvg-logo=\"http://redworld.pro:8880/images/86a3f81ceed301002c0847910dc58332.jpg\" group-title=\"⭐️Navidad 2026\",Quiero un perro para Navidad, Charlie Brown (2003)",
       "category": "⭐️Navidad 2026",
       "logo": "http://redworld.pro:8880/images/86a3f81ceed301002c0847910dc58332.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/569359.avi",
@@ -6583,14 +7487,14 @@
     },
     {
       "name": "Rastreado (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/21bee691680b928e7148026cbff190e2.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/569416.mp4",
       "type": "movie"
     },
     {
       "name": "Atoman (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/4f4ba701d8313cd2ee86af2b87dc9569.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/569417.mp4",
       "type": "movie"
@@ -6610,7 +7514,7 @@
       "type": "movie"
     },
     {
-      "name": "Mr. Plankton (2026)",
+      "name": "Mr. Plankton (2026)\" tvg-logo=\"http://redworld.pro:8880/images/646f8ba122379ab4e2c1f1472b282980.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",SpongeBob SquarePants: Merry Christmas, Mr. Plankton (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/646f8ba122379ab4e2c1f1472b282980.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/569490.mp4",
@@ -6652,7 +7556,7 @@
       "type": "movie"
     },
     {
-      "name": "el alma de París (2026)",
+      "name": "el alma de París (2026)\" tvg-logo=\"http://redworld.pro:8880/images/6b34286afa3ba0a4ad9ab042d1e3e0f3.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Quasimodo, el alma de París (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/6b34286afa3ba0a4ad9ab042d1e3e0f3.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/569498.mp4",
@@ -6701,7 +7605,7 @@
       "type": "movie"
     },
     {
-      "name": "Drake & Josh (2008)",
+      "name": "Drake & Josh (2008)\" tvg-logo=\"http://redworld.pro:8880/images/cdcda7ad623dc1a134d94dbcf07ab870.jpg\" group-title=\"⭐️Navidad 2026\",Feliz Navidad, Drake & Josh (2008)",
       "category": "⭐️Navidad 2026",
       "logo": "http://redworld.pro:8880/images/cdcda7ad623dc1a134d94dbcf07ab870.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/569509.mp4",
@@ -6855,7 +7759,7 @@
       "type": "movie"
     },
     {
-      "name": "el cordero: El vuelo antes de Navidad (2021)",
+      "name": "el cordero: El vuelo antes de Navidad (2021)\" tvg-logo=\"http://redworld.pro:8880/images/0ae2e1b77a290dbda76ff0ca4681bba2.jpg\" group-title=\"⭐️Navidad 2026\",Shaun, el cordero: El vuelo antes de Navidad (2021)",
       "category": "⭐️Navidad 2026",
       "logo": "http://redworld.pro:8880/images/0ae2e1b77a290dbda76ff0ca4681bba2.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/569534.mp4",
@@ -6939,8 +7843,8 @@
       "type": "movie"
     },
     {
-      "name": "Stellar Force (2025)",
-      "category": "⭐️Películas 2025 ",
+      "name": "Stellar Force (2025)\" tvg-logo=\"http://redworld.pro:8880/images/9e14af24fe72153ae7949a76fd619ede.jpg\" group-title=\"⭐️Películas 2025 \",Mundo Miraculous: Tokio, Stellar Force (2025)",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/9e14af24fe72153ae7949a76fd619ede.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/569638.mp4",
       "type": "movie"
@@ -6968,14 +7872,14 @@
     },
     {
       "name": "Masha y el oso (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/03acc38b168dd2ef6037f7fc59729cbb.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/569928.mp4",
       "type": "movie"
     },
     {
       "name": "Súper canino (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/d511d3084790cb25e51ed320a75abd2d.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/569929.mp4",
       "type": "movie"
@@ -7009,7 +7913,7 @@
       "type": "movie"
     },
     {
-      "name": "Aubrey Flint (2026)",
+      "name": "Aubrey Flint (2026)\" tvg-logo=\"http://redworld.pro:8880/images/ba33ebbf28a9340fe40411553c743052.jpg\" group-title=\"⭐️ Estrenos 2026 ⭐️\",Feliz Navidad, Aubrey Flint (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/ba33ebbf28a9340fe40411553c743052.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/569934.mp4",
@@ -7024,7 +7928,7 @@
     },
     {
       "name": "El Bebé Maldito (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/d22ffd64c94307937b81bb04cdad5245.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/569979.mp4",
       "type": "movie"
@@ -7066,7 +7970,7 @@
     },
     {
       "name": "El sueño de un chico de favela (2025)",
-      "category": "⭐️Películas 2025 ",
+      "category": "⭐️Películas 2025",
       "logo": "http://redworld.pro:8880/images/3a6e64dd94cea2f6e90e45c47a0f92c6.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/569993.mp4",
       "type": "movie"
