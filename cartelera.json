@@ -5686,13 +5686,6 @@
       "type": "movie"
     },
     {
-      "name": "Digger (2026) CAM",
-      "category": "⭐️ Estrenos 2026 ⭐️",
-      "logo": "http://redworld.pro:8880/images/83da339f1b4fb0ef96e7e4df58fb4f52.jpg",
-      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/566763.mp4",
-      "type": "movie"
-    },
-    {
       "name": "Hot Wheels ¡Máxima Velocidad! Ataque del T-Rex (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/969c3a944b16a96d02829fc5b34ff7dc.jpg",
@@ -7097,6 +7090,48 @@
       "category": "⭐️Navidad 2026",
       "logo": "http://redworld.pro:8880/images/d193259a6b943c4a78577a5f35dd6347.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570266.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Permafrost (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/09d4261a2462627f1affec37e1ab169c.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570364.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Las chicas no lloran (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/437bd39c53108978eeb059040a9a439f.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570366.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "tu madre (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/805891ef6c89afcf399f573117631d54.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570367.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Digger (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/24cbbe0de156b1a181a648564130ce3c.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570368.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "El ladrón caballero (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/72410b888cada350ed86b29032fd84a4.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570369.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Supervivenc.IA (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/2c014c3fa09c8f6b87860219c35bb50b.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570370.mp4",
       "type": "movie"
     }
   ]
