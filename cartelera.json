@@ -6204,13 +6204,6 @@
       "type": "movie"
     },
     {
-      "name": "Yo Soy Rocky (2026) CAM",
-      "category": "⭐️ Estrenos 2026 ⭐️",
-      "logo": "http://redworld.pro:8880/images/b0c71222ed857c485fb7d760383ab3a2.jpg",
-      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/568471.mp4",
-      "type": "movie"
-    },
-    {
       "name": "Ebenezer: Los fantasmas de Navidad (2026) CAM SUB",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/10de94de16c1cff2e9c706631f366fa1.jpg",
@@ -7195,6 +7188,41 @@
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/7e206ae875a4933b5e9d0c38ffca087d.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570428.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Hive (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/bd04fefc910a0fa83deadd7e9ccbe335.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570442.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Yo soy Rocky (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/fdec0fa56e0dd41384980ff0e1928abe.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570443.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "La Caja Del Demonio (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/ae2f96d8310b0462a3e5db9b968a4cfe.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570444.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Campioni (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/d213c6675eb7a5839475f3859a48d1ce.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570445.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "El Nacimiento De Cristo (2026) CAM",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/152deaa22f370eacaa369f5b49e800fe.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570446.mp4",
       "type": "movie"
     }
   ]
