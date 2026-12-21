@@ -7296,13 +7296,6 @@
       "type": "movie"
     },
     {
-      "name": "Avengers: Doomsday (2026) CAM",
-      "category": "⭐️ Estrenos 2026 ⭐️",
-      "logo": "http://redworld.pro:8880/images/a1fc8273a00d5f7746969c6439a2e222.jpg",
-      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570738.mp4",
-      "type": "movie"
-    },
-    {
       "name": "Ramayana: El Nacimiento de una Leyenda (2026) SUB",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/4630a0e24e5c3d1c841fca570b25c33e.jpg",
@@ -7363,6 +7356,20 @@
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/f02085157f5a968fe55bf2b7cd45b7b9.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570948.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Avengers: Doomsday (2026) CAM SUBTITULADO",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/a1fc8273a00d5f7746969c6439a2e222.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571118.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Avengers: Doomsday (2026) CAM",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/a1fc8273a00d5f7746969c6439a2e222.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571119.mp4",
       "type": "movie"
     }
   ]
