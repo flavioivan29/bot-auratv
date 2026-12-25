@@ -7247,13 +7247,6 @@
       "type": "movie"
     },
     {
-      "name": "Duna: Parte tres (2026) CAM",
-      "category": "⭐️ Estrenos 2026 ⭐️",
-      "logo": "http://redworld.pro:8880/images/77022211e676fded91714261af830d8d.jpg",
-      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570487.mp4",
-      "type": "movie"
-    },
-    {
       "name": "El crucero de los ladrones (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/91b95a97e2fb278ba5d9b615612fdda2.jpg",
@@ -7359,13 +7352,6 @@
       "type": "movie"
     },
     {
-      "name": "Avengers: Doomsday (2026) CAM",
-      "category": "⭐️ Estrenos 2026 ⭐️",
-      "logo": "http://redworld.pro:8880/images/a1fc8273a00d5f7746969c6439a2e222.jpg",
-      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571119.mp4",
-      "type": "movie"
-    },
-    {
       "name": "Let's Have Kids! (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/5758a77b3250b72127acefd4da0fd70e.jpg",
@@ -7461,6 +7447,34 @@
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/08f4359d75efbdb63d7c92504ca2e226.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571183.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Made in Abyss: Mezameru Shinpi (2026) CAM",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/12657d26184aa31517a420935ec29bc1.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571207.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "El Samurai y el Prisionero (2026) SUB",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/3d4a4eb001414b494e04ba2f88c5cca0.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571208.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Duna: Parte tres (2026) CAM",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/77022211e676fded91714261af830d8d.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571210.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Avengers: Doomsday (2026) CAM",
+      "category": "⭐️Navidad 2026",
+      "logo": "http://redworld.pro:8880/images/a1fc8273a00d5f7746969c6439a2e222.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571211.mp4",
       "type": "movie"
     }
   ]
