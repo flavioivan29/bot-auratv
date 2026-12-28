@@ -4860,13 +4860,6 @@
       "type": "movie"
     },
     {
-      "name": "Solo por una noche (2026) CAM",
-      "category": "⭐️ Estrenos 2026 ⭐️",
-      "logo": "http://redworld.pro:8880/images/576fff6b9341e416bb9bc7ec2aa6d097.jpg",
-      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/560193.mp4",
-      "type": "movie"
-    },
-    {
       "name": "la película: Yoshiwara en llamas (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/b31b37fd4f52b6d3c1176a1dee88a68f.jpg",
@@ -7156,13 +7149,6 @@
       "type": "movie"
     },
     {
-      "name": "El Ángel Guardián (2026) CAM",
-      "category": "⭐️ Estrenos 2026 ⭐️",
-      "logo": "http://redworld.pro:8880/images/181b7edfefdfd0cd646d2095ab121ad7.jpg",
-      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570423.mp4",
-      "type": "movie"
-    },
-    {
       "name": "Virtuosas (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/b7d5b49085a8e94c8e115e9fbdbba45d.jpg",
@@ -7387,13 +7373,6 @@
       "type": "movie"
     },
     {
-      "name": "Ebenezer: Los fantasmas de Navidad (2026) SUB",
-      "category": "⭐️ Estrenos 2026 ⭐️",
-      "logo": "http://redworld.pro:8880/images/fdade7af227e9c7c1c9eb891e177325a.jpg",
-      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571125.mp4",
-      "type": "movie"
-    },
-    {
       "name": "El hombre de mis fantasias (2026)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/b35961d9d242c2cbc9ea2603a8a502d2.jpg",
@@ -7503,6 +7482,27 @@
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/2432f0a240c7af99340bee158b8d9c37.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571241.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "La huella del oro (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/46e289db9c1ecb84eb01ff665f08e16c.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571245.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "El Ángel Guardián (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/181b7edfefdfd0cd646d2095ab121ad7.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571246.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Ebenezer: Los fantasmas de Navidad (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/fdade7af227e9c7c1c9eb891e177325a.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571247.mp4",
       "type": "movie"
     }
   ]
