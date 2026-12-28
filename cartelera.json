@@ -6358,13 +6358,6 @@
       "type": "movie"
     },
     {
-      "name": "Los Juegos del Hambre: Amanecer en la cosecha (2026) CAM",
-      "category": "⭐️ Estrenos 2026 ⭐️",
-      "logo": "http://redworld.pro:8880/images/83feb543e27ea7ddbe11ab6fbbec837e.jpg",
-      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/569288.mp4",
-      "type": "movie"
-    },
-    {
       "name": "La Gran Sangre: ojo x ojo (2026) CAM",
       "category": "⭐️Peliculas Peruanas",
       "logo": "http://redworld.pro:8880/images/2319e83fb54f2826301534a1cafbbc61.jpg",
@@ -7045,21 +7038,21 @@
     },
     {
       "name": "Las víctimas del día (2025)",
-      "category": "⭐️Navidad 2026",
+      "category": "⭐️Películas 2025 ",
       "logo": "http://redworld.pro:8880/images/a84b062c430adfb082eeca98376b6010.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570263.mp4",
       "type": "movie"
     },
     {
       "name": "Cómo robar un banco (2026)",
-      "category": "⭐️Navidad 2026",
+      "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/cc56747e273157e6a07e30026255d222.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570265.mp4",
       "type": "movie"
     },
     {
       "name": "Wildwood: El bosque salvaje (2026)",
-      "category": "⭐️Navidad 2026",
+      "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/d193259a6b943c4a78577a5f35dd6347.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570266.mp4",
       "type": "movie"
@@ -7262,7 +7255,7 @@
     },
     {
       "name": "Kung-fu (2026)",
-      "category": "⭐️Navidad 2026",
+      "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/717a82778d8e9436112a7fbce9377187.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/570737.mp4",
       "type": "movie"
@@ -7451,7 +7444,7 @@
     },
     {
       "name": "Avengers: Doomsday (2026) CAM",
-      "category": "⭐️Navidad 2026",
+      "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/a1fc8273a00d5f7746969c6439a2e222.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571211.mp4",
       "type": "movie"
@@ -7503,6 +7496,41 @@
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/fdade7af227e9c7c1c9eb891e177325a.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571247.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Doraemon: Nobita Y El Nuevo Castillo Del Diablo Submarino (2026) SUB",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/e2b12a8de978ae8cb20723f9479b198a.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571249.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Batman: Knightfall Parte 2: Knightquest (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/1bfc523cab0279fd5cd3aaaf513451e3.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571250.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Primetime (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/c13a73af0035e37c9b8da8da313e7914.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571251.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Los juegos del hambre: Amanecer en la cosecha (2026) CAM",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/603768c20145d8b901262c6a82b998b7.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571252.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Jumanji: En el mundo real (2026) CAM",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/28d8342a895d4498be964cd09be9973a.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571253.mp4",
       "type": "movie"
     }
   ]
