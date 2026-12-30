@@ -6862,13 +6862,6 @@
       "type": "movie"
     },
     {
-      "name": "La nueva Focker (2026) CAM",
-      "category": "⭐️ Estrenos 2026 ⭐️",
-      "logo": "http://redworld.pro:8880/images/cc7d25e9cc2efe70c0935401a5526789.jpg",
-      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/569543.mp4",
-      "type": "movie"
-    },
-    {
       "name": "Reporte de un Asesino (2025)",
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/8195a8f09b02b4d1f14206fb5ce1f0e8.jpg",
@@ -7531,6 +7524,27 @@
       "category": "⭐️ Estrenos 2026 ⭐️",
       "logo": "http://redworld.pro:8880/images/28d8342a895d4498be964cd09be9973a.jpg",
       "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571253.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "A Toda Madre (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/fa82683f59b5f0d5e232a561db0b1ac9.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571262.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "La nueva Focker (2026)",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/f099f6393e702318086e1d6abf2dd8ad.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571263.mp4",
+      "type": "movie"
+    },
+    {
+      "name": "Spider-Man: Un nuevo día (2026) Versión extendida",
+      "category": "⭐️ Estrenos 2026 ⭐️",
+      "logo": "http://redworld.pro:8880/images/45f16ad7f5358bb6628069286007c316.jpg",
+      "url": "http://redworld.pro:8880/movie/JuanVenegas/7SJ3aNs6qByf/571264.mp4",
       "type": "movie"
     }
   ]
